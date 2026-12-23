@@ -22,12 +22,12 @@ export interface Surroundings {
 }
 
 const AGENT = "niyamkit-watcher";
-const USER_AGENT = `${AGENT}/0.1 (open-source law change watcher; one or two pages a day)`;
+export const USER_AGENT = `${AGENT}/0.1 (open-source law change watcher; a few pages every 3 days)`;
 /** Enough to compare with several pages of a list, and small enough to read by eye. */
 const REMEMBERED = 200;
 const NOTHING_KNOWN: PageState = { notices: [], failures: 0 };
 
-const crawlRules = async (get: Fetch, origin: string): Promise<CrawlRules> => {
+export const crawlRules = async (get: Fetch, origin: string): Promise<CrawlRules> => {
   const { status, text } = await download(get, `${origin}/robots.txt`, USER_AGENT, "text/plain");
   if (status === 200) return readRobots(text, AGENT);
   // By the standard, a missing file allows everything, and any other answer means "stay out".

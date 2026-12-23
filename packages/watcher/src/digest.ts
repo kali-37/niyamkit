@@ -47,7 +47,7 @@ const section = ({ page, changes }: PageReport): string => {
 };
 
 /** Cuts between two lines, so that no link or word is torn apart. */
-const shorten = (body: string): string => {
+export const shorten = (body: string): string => {
   if (body.length <= LONGEST_BODY) return body;
   const end = body.lastIndexOf("\n", LONGEST_BODY);
   return `${body.slice(0, end)}\n\n**The list was cut here. Look at the pages themselves.**`;

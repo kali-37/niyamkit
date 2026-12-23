@@ -12,7 +12,8 @@
     }
   },
   "bin": {
-    "niyam-watch": "./dist/cli.js"
+    "niyam-watch": "./dist/cli.js",
+    "niyam-read": "./dist/read-cli.js"
   },
   "engines": {
     "node": ">=22.18"

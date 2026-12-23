@@ -1,15 +1,16 @@
 name: Law watch
 on:
   schedule:
-    # 06:10 in Nepal, before offices open.
-    - cron: "25 0 * * *"
+    # 06:10 in Nepal, before offices open, on the 1st, 4th, 7th … of each month: never more than
+    # 3 days apart. The AI reading below fits OpenRouter's free 50 requests a day with room to spare.
+    - cron: "25 0 */3 * *"
   workflow_dispatch:
 permissions: {}
 concurrency: law-watch
 jobs:
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 50
     permissions:
       contents: write # only to keep the state on the branch "watch-state"
       issues: write
@@ -23,6 +24,8 @@ jobs:
           node-version: 22
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec tsc -b packages/watcher
+      # pdftotext and pdftoppm, which turn scanned notices into text and pictures for the AI reading.
+      - run: command -v pdftoppm || (sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils)
       # Only the steps that talk to GitHub get the token, never the one that reads foreign pages.
       - name: Get the state of the last run
         env:
@@ -45,6 +48,16 @@ jobs:
         # Below the limit of the job, so that a hang still leaves time for the steps after it.
         timeout-minutes: 8
         run: node packages/watcher/dist/cli.js --state .watch
+      # Reads each new notice with a free AI model and adds a summary and a suggested change to the
+      # issue, marked as not verified. It changes no rule. It gets the OpenRouter key and no GitHub
+      # token, because it reads foreign files. When it fails, the issue goes out without it.
+      - name: Read the new notices with AI
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node packages/watcher/dist/read-cli.js --state .watch --rules packages/nepal/src/data
       # The text comes from other people's sites. It goes through files and never into a command.
       - name: Open an issue when there is something to check
         id: issue
@@ -63,7 +76,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         working-directory: .watch
         run: |
-          rm -f issue.json ./*.new
+          rm -f issue.json to-read.json ./*.new
           git add -A
           git diff --cached --quiet && exit 0
           git -c user.name="github-actions[bot]" \

@@ -83,15 +83,15 @@ value added tax, which Niyamkit does not.
 
 ## How it is built
 
-| Folder                                 | What it holds                                                                       |
-| -------------------------------------- | ----------------------------------------------------------------------------------- |
-| [`packages/engine`](packages/engine)   | A small rules engine with no dependencies. It holds no rule of Nepal                |
-| [`packages/nepal`](packages/nepal)     | The rules: dated values in JSON, formulas in TypeScript                             |
-| [`packages/watcher`](packages/watcher) | Looks at government sites once a day and opens an issue when a law may have changed |
-| [`apps/api`](apps/api)                 | An HTTP API for one Cloudflare Worker                                               |
-| [`apps/web`](apps/web)                 | A calculator page. It calculates in the browser and sends nothing                   |
-| [`cases`](cases)                       | Worked examples as plain JSON, for any program in any language                      |
-| [`oracle`](oracle)                     | A second income tax program in Python, written separately to check the first        |
+| Folder                                 | What it holds                                                                      |
+| -------------------------------------- | ---------------------------------------------------------------------------------- |
+| [`packages/engine`](packages/engine)   | A small rules engine with no dependencies. It holds no rule of Nepal               |
+| [`packages/nepal`](packages/nepal)     | The rules: dated values in JSON, formulas in TypeScript                            |
+| [`packages/watcher`](packages/watcher) | Checks government sites every 3 days; opens an issue with an unverified AI summary |
+| [`apps/api`](apps/api)                 | An HTTP API for one Cloudflare Worker                                              |
+| [`apps/web`](apps/web)                 | A calculator page. It calculates in the browser and sends nothing                  |
+| [`cases`](cases)                       | Worked examples as plain JSON, for any program in any language                     |
+| [`oracle`](oracle)                     | A second income tax program in Python, written separately to check the first       |
 
 [How it works](docs/how-it-works.md) · [Use the API](docs/api.md) ·
 [Put it online](docs/deploy.md) · [The watcher](docs/watcher.md) · [Decisions](docs/adr)

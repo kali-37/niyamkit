@@ -21,6 +21,13 @@ export interface Notice {
   readonly file?: string;
 }
 
+/** A new or changed notice that looks like a change of law, for the reader to open. */
+export interface ToRead extends Notice {
+  /** The name of the page that listed it. */
+  readonly from: string;
+  readonly affects: readonly string[];
+}
+
 /** What is remembered about one page between runs. */
 export interface PageState {
   readonly notices: readonly Notice[];
