@@ -43,6 +43,8 @@ jobs:
           VITE_REPOSITORY: ${{ github.server_url }}/${{ github.repository }}
           # Set the variable VITE_PAYROLL to link to a payroll service. Empty means no link.
           VITE_PAYROLL: ${{ vars.VITE_PAYROLL }}
+          # Set the variable VITE_SITE to the public address for search engines. Empty means none.
+          VITE_SITE: ${{ vars.VITE_SITE }}
       - run: pnpm --filter @niyamkit/api exec wrangler deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

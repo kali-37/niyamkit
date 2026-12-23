@@ -22,6 +22,10 @@ Open <http://localhost:8787>.
 
 Wrangler prints the address, which ends in `workers.dev`.
 
+For search engines, build with your public address, for example
+`VITE_SITE=https://tax.example.com pnpm build`. The page then gets links to its English and Nepali
+versions, and the site gets `robots.txt` and `sitemap.xml`. Without it there are none.
+
 ## Deploy it from GitHub
 
 The workflow **Deploy** runs only when you start it by hand.
