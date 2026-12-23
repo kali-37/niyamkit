@@ -48,8 +48,10 @@ beforeEach(() => {
 describe("the calculator", () => {
   it("links to a payroll service only when it is given one", () => {
     expect(root.querySelectorAll("footer a")).toHaveLength(0);
+    expect(root.querySelectorAll("header a")).toHaveLength(0);
     mount(root, { now: NOW, language: "ne", payroll: "https://example.org" });
     expect(find("footer a").getAttribute("href")).toBe("https://example.org/?lang=ne");
+    expect(find("header a.premium").getAttribute("href")).toBe("https://example.org/?lang=ne");
   });
 
   it("says that it is a beta in both languages, also beside a result", () => {
@@ -235,6 +237,7 @@ describe("the calculator", () => {
 
   it("links to the project only when it has a public address", () => {
     expect(root.querySelectorAll("footer a")).toHaveLength(0);
+    expect(root.querySelectorAll("header a")).toHaveLength(0);
     mount(root, { now: NOW, language: "ne", repository: "https://example.org/code" });
     const links = [...root.querySelectorAll<HTMLAnchorElement>("footer a")].map(({ href }) => href);
     expect(links).toEqual([

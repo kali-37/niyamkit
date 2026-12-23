@@ -123,7 +123,17 @@ export const mount = (root: HTMLElement, settings: Settings): void => {
         "header",
         {},
         el("div", {}, el("h1", {}, "Niyamkit"), el("p", {}, WORDS.tagline[language])),
-        languageButton(language, (next) => change({ language: next }, "#language")),
+        el(
+          "div",
+          { class: "header-actions" },
+          settings.payroll !== undefined &&
+            el(
+              "a",
+              { class: "premium", href: `${settings.payroll}/?lang=${language}` },
+              WORDS.premium[language],
+            ),
+          languageButton(language, (next) => change({ language: next }, "#language")),
+        ),
       ),
       el(
         "aside",

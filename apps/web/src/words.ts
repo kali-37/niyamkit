@@ -81,6 +81,7 @@ export const WORDS = {
   print: { en: "Print or save as PDF", ne: "छाप्नुहोस् वा PDF बनाउनुहोस्" },
   rulesVersion: { en: "Version of the rules", ne: "नियमको संस्करण" },
   payroll: { en: "Payroll for a whole staff (paid)", ne: "सबै कर्मचारीको तलबी (सशुल्क)" },
+  premium: { en: "Payroll for your staff", ne: "कर्मचारीको तलबी" },
   sourceCode: { en: "See the code", ne: "कोड हेर्नुहोस्" },
   reportMistake: { en: "Report a mistake", ne: "गल्ती भए जानकारी दिनुहोस्" },
 } as const satisfies Record<string, Label>;

@@ -63,6 +63,36 @@ header p {
   color: var(--quiet);
 }
 
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* The way to the paid payroll: a quiet pill, so it never competes with the free calculator. */
+.premium {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: var(--brand);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.premium::after {
+  content: "→";
+  margin-left: 0.4rem;
+}
+
+.premium:hover {
+  border-color: var(--brand);
+}
+
 .beta {
   margin: 0 0 1.5rem;
   padding: 0.75rem 1rem;
@@ -301,6 +331,7 @@ footer {
   }
 
   button,
+  .premium,
   .privacy,
   small {
     display: none;
