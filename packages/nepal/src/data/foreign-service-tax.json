@@ -1,0 +1,43 @@
+{
+  "np.foreign_service_tax.param.rate": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax on foreign-currency income from software, consultancy or social media content",
+      "ne": "विदेशी मुद्रामा प्राप्त सफ्टवेयर, परामर्श वा सामाजिक सञ्जाल आयमा कर"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.05",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(4ka), p.160 and endnote 435"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.05",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "pp.5-6"
+          },
+          {
+            "source": "ord-21-2083",
+            "locator": "s.3(7), p.4: adds s.95ka(5kha) on land pooling only"
+          }
+        ],
+        "note": {
+          "en": "Ordinance 21 of 2083 changed section 95ka from 23 Mangsir 2083, but not the subsections on this income.",
+          "ne": "२०८३ को अध्यादेश नं. २१ ले २३ मंसिर २०८३ देखि दफा ९५क मा संशोधन गर्‍यो, तर यो आयसम्बन्धी उपदफा बदलेन।"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "niyamkit",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-22",
+  "workers_dev": true,
+  "send_metrics": false,
+  "upload_source_maps": true,
+  // The calculator site. It is served without starting the Worker, so it costs no requests.
+  "assets": {
+    "directory": "../web/dist",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/v1/*"]
+  },
+  // Counts are per location and approximate. This slows abuse down; it is not a quota.
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }
+  ],
+  // Query strings are cut from the logs. The API also refuses inputs in a query string.
+  "observability": {
+    "enabled": true,
+    "redact_query_string": true,
+    // Without this, the address of every caller would be kept for some days.
+    "logs": { "invocation_logs": false }
+  }
+}

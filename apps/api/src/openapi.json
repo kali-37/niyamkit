@@ -1,0 +1,848 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Niyamkit API",
+    "version": "0.1.0",
+    "license": {
+      "name": "Apache-2.0",
+      "identifier": "Apache-2.0"
+    },
+    "description": "Nepal's tax and benefit rules, each with its source. Unofficial: not tax or legal advice, and not affiliated with the Government of Nepal. Incomes sent to /v1/calculate are not stored or logged."
+  },
+  "servers": [
+    {
+      "url": "/"
+    }
+  ],
+  "paths": {
+    "/v1/programs": {
+      "get": {
+        "operationId": "listPrograms",
+        "summary": "What can be calculated, and with which inputs",
+        "responses": {
+          "200": {
+            "description": "The programs",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Programs"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/parameters": {
+      "get": {
+        "operationId": "listParameters",
+        "summary": "Every value of the law, with its dates and sources",
+        "responses": {
+          "200": {
+            "description": "The parameters",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Parameters"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/openapi.json": {
+      "get": {
+        "operationId": "getOpenApi",
+        "summary": "This description",
+        "responses": {
+          "200": {
+            "description": "OpenAPI 3.1",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/calculate": {
+      "post": {
+        "operationId": "calculate",
+        "summary": "Calculate one program for one period",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Question"
+              },
+              "examples": {
+                "salary": {
+                  "summary": "A salary of 12 lakh in 2083/84",
+                  "value": {
+                    "program": "income-tax",
+                    "fiscalYear": "2083/84",
+                    "inputs": {
+                      "filing": "single",
+                      "employment_income": "1200000"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "The result, its sources and the steps",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Report"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Something in the request is wrong",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Not a POST",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Body over 16 KB",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Not JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "The request is fine, but there is no verified rule for it",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too many requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Label": {
+        "type": "object",
+        "required": ["en", "ne"],
+        "properties": {
+          "en": {
+            "type": "string",
+            "description": "English"
+          },
+          "ne": {
+            "type": "string",
+            "description": "Nepali"
+          }
+        }
+      },
+      "Encoded": {
+        "description": "Money is rupees as text, ratio is a share of one as text, bands is a list",
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["upTo", "rate"],
+              "properties": {
+                "upTo": {
+                  "type": ["string", "null"]
+                },
+                "rate": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "Meta": {
+        "type": "object",
+        "required": ["rulesVersion", "disclaimer"],
+        "properties": {
+          "rulesVersion": {
+            "type": "string",
+            "description": "Version of the rules"
+          },
+          "disclaimer": {
+            "$ref": "#/components/schemas/Label"
+          }
+        }
+      },
+      "Status": {
+        "type": "string",
+        "enum": ["official", "secondary", "interpretation", "disputed"],
+        "description": "official: read at a government source. secondary: found only at accountants, lawyers or the press. interpretation: the law is unclear and this project chose a reading. disputed: sources disagree"
+      },
+      "Question": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["program", "inputs"],
+        "properties": {
+          "program": {
+            "type": "string",
+            "description": "From /v1/programs"
+          },
+          "fiscalYear": {
+            "type": "string",
+            "description": "Such as 2083/84"
+          },
+          "on": {
+            "type": "string",
+            "description": "One day",
+            "format": "date"
+          },
+          "from": {
+            "type": "string",
+            "description": "First day",
+            "format": "date"
+          },
+          "to": {
+            "type": "string",
+            "description": "First day that no longer counts",
+            "format": "date"
+          },
+          "inputs": {
+            "type": "object",
+            "description": "By short name. Amounts are rupees as text, such as \"1200000\". Whole numbers are text too.",
+            "additionalProperties": {
+              "type": ["string", "boolean"]
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": ["fiscalYear"]
+          },
+          {
+            "required": ["on"]
+          },
+          {
+            "required": ["from", "to"]
+          }
+        ]
+      },
+      "Programs": {
+        "type": "object",
+        "required": ["programs", "fiscalYears", "meta"],
+        "properties": {
+          "programs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Program"
+            }
+          },
+          "fiscalYears": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "from", "to"],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "Such as 2083/84"
+                },
+                "from": {
+                  "type": "string",
+                  "description": "First day",
+                  "format": "date"
+                },
+                "to": {
+                  "type": "string",
+                  "description": "First day of the next year",
+                  "format": "date"
+                }
+              }
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        }
+      },
+      "Program": {
+        "type": "object",
+        "required": ["id", "title", "per", "fiscalYears", "inputs", "outputs", "limits"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Used in questions"
+          },
+          "title": {
+            "$ref": "#/components/schemas/Label"
+          },
+          "per": {
+            "type": "string",
+            "enum": ["year", "month", "day"],
+            "description": "The time that one answer covers. year needs fiscalYear"
+          },
+          "fiscalYears": {
+            "type": "array",
+            "description": "Years with values",
+            "items": {
+              "type": "string"
+            }
+          },
+          "inputs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "kind", "label", "required"],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "Short name, used in questions and results"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": ["money", "ratio", "int", "bool", "code", "bands"]
+                },
+                "label": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "choices": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["code", "label"],
+                    "properties": {
+                      "code": {
+                        "type": "string",
+                        "description": "Used in questions and results"
+                      },
+                      "label": {
+                        "$ref": "#/components/schemas/Label"
+                      }
+                    }
+                  }
+                },
+                "required": {
+                  "type": "boolean"
+                },
+                "help": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "ifOmitted": {
+                  "type": "object",
+                  "description": "What is assumed when the input is left out",
+                  "required": ["value", "note"],
+                  "properties": {
+                    "value": {
+                      "$ref": "#/components/schemas/Encoded"
+                    },
+                    "note": {
+                      "$ref": "#/components/schemas/Label"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "outputs": {
+            "type": "array",
+            "description": "The headline result comes first",
+            "items": {
+              "type": "object",
+              "required": ["name", "kind", "label"],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "Short name, used in questions and results"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": ["money", "ratio", "int", "bool", "code", "bands"]
+                },
+                "label": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "choices": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["code", "label"],
+                    "properties": {
+                      "code": {
+                        "type": "string",
+                        "description": "Used in questions and results"
+                      },
+                      "label": {
+                        "$ref": "#/components/schemas/Label"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "limits": {
+            "type": "array",
+            "description": "What the answer does not take into account",
+            "items": {
+              "$ref": "#/components/schemas/Label"
+            }
+          }
+        }
+      },
+      "Parameters": {
+        "type": "object",
+        "required": ["parameters", "meta"],
+        "properties": {
+          "parameters": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Parameter"
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        }
+      },
+      "Parameter": {
+        "type": "object",
+        "required": ["id", "kind", "label", "entries", "gaps"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Full id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["money", "ratio", "int", "bool", "code", "bands"]
+          },
+          "label": {
+            "$ref": "#/components/schemas/Label"
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "from",
+                "to",
+                "value",
+                "status",
+                "force",
+                "checkedBy",
+                "alternatives",
+                "citations"
+              ],
+              "properties": {
+                "from": {
+                  "type": "string",
+                  "description": "First day",
+                  "format": "date"
+                },
+                "to": {
+                  "type": "string",
+                  "description": "First day outside",
+                  "format": "date"
+                },
+                "value": {
+                  "$ref": "#/components/schemas/Encoded"
+                },
+                "status": {
+                  "$ref": "#/components/schemas/Status"
+                },
+                "force": {
+                  "type": "string",
+                  "enum": ["act", "ordinance", "rule", "guidance", "assumption"]
+                },
+                "checkedBy": {
+                  "type": ["string", "null"],
+                  "description": "The person who compared the value with its source, if anyone has"
+                },
+                "note": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["value", "why"],
+                    "properties": {
+                      "value": {
+                        "$ref": "#/components/schemas/Encoded"
+                      },
+                      "why": {
+                        "$ref": "#/components/schemas/Label"
+                      }
+                    }
+                  }
+                },
+                "citations": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["title", "publisher", "url", "locator", "method", "readOn"],
+                    "properties": {
+                      "title": {
+                        "type": "string",
+                        "description": "Title of the source"
+                      },
+                      "publisher": {
+                        "type": "string",
+                        "description": "Who published it"
+                      },
+                      "url": {
+                        "type": "string",
+                        "description": "Where it stands",
+                        "format": "uri"
+                      },
+                      "locator": {
+                        "type": "string",
+                        "description": "Section, page or row"
+                      },
+                      "method": {
+                        "type": "string",
+                        "enum": ["eye", "machine"],
+                        "description": "eye: read from the page itself. machine: from extracted text, which can be wrong"
+                      },
+                      "readOn": {
+                        "type": "string",
+                        "description": "Day on which it was read",
+                        "format": "date"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "gaps": {
+            "type": "array",
+            "description": "Times for which there is knowingly no value",
+            "items": {
+              "type": "object",
+              "required": ["from", "to", "reason"],
+              "properties": {
+                "from": {
+                  "type": "string",
+                  "description": "First day",
+                  "format": "date"
+                },
+                "to": {
+                  "type": "string",
+                  "description": "First day outside",
+                  "format": "date"
+                },
+                "reason": {
+                  "$ref": "#/components/schemas/Label"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Report": {
+        "type": "object",
+        "required": [
+          "program",
+          "rulesVersion",
+          "period",
+          "status",
+          "checked",
+          "results",
+          "values",
+          "otherReadings",
+          "assumed",
+          "unread",
+          "steps",
+          "laws",
+          "meta"
+        ],
+        "properties": {
+          "program": {
+            "type": "string",
+            "description": "The program"
+          },
+          "rulesVersion": {
+            "type": "string",
+            "description": "Version of the rules"
+          },
+          "period": {
+            "type": "object",
+            "required": ["start", "end"],
+            "properties": {
+              "start": {
+                "type": "string",
+                "description": "First day",
+                "format": "date"
+              },
+              "end": {
+                "type": "string",
+                "description": "First day outside",
+                "format": "date"
+              }
+            }
+          },
+          "status": {
+            "$ref": "#/components/schemas/Status"
+          },
+          "checked": {
+            "type": "boolean",
+            "description": "Whether a person has compared every value behind the result with its source"
+          },
+          "results": {
+            "type": "object",
+            "description": "By short name",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Encoded"
+            }
+          },
+          "values": {
+            "type": "array",
+            "description": "Each value of the law that was used",
+            "items": {
+              "type": "object",
+              "required": ["id", "kind", "label", "value", "status", "checkedBy", "citations"],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Full id"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": ["money", "ratio", "int", "bool", "code", "bands"]
+                },
+                "label": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "value": {
+                  "$ref": "#/components/schemas/Encoded"
+                },
+                "status": {
+                  "$ref": "#/components/schemas/Status"
+                },
+                "note": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "checkedBy": {
+                  "type": ["string", "null"],
+                  "description": "The person who compared the value with its source, if anyone has"
+                },
+                "citations": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["title", "publisher", "url", "locator", "method"],
+                    "properties": {
+                      "title": {
+                        "type": "string",
+                        "description": "Title of the source"
+                      },
+                      "publisher": {
+                        "type": "string",
+                        "description": "Who published it"
+                      },
+                      "url": {
+                        "type": "string",
+                        "description": "Where it stands",
+                        "format": "uri"
+                      },
+                      "locator": {
+                        "type": "string",
+                        "description": "Section, page or row"
+                      },
+                      "method": {
+                        "type": "string",
+                        "enum": ["eye", "machine"],
+                        "description": "eye: read from the page itself. machine: from extracted text, which can be wrong"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "otherReadings": {
+            "type": "array",
+            "description": "What changes if an unclear or disputed point goes the other way",
+            "items": {
+              "type": "object",
+              "required": ["param", "why", "results"],
+              "properties": {
+                "param": {
+                  "type": "string",
+                  "description": "The value in question"
+                },
+                "why": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "results": {
+                  "type": "object",
+                  "description": "The results that would change",
+                  "additionalProperties": {
+                    "$ref": "#/components/schemas/Encoded"
+                  }
+                }
+              }
+            }
+          },
+          "assumed": {
+            "type": "array",
+            "description": "Inputs left out, and what was assumed",
+            "items": {
+              "type": "object",
+              "required": ["input", "note"],
+              "properties": {
+                "input": {
+                  "type": "string",
+                  "description": "Short name"
+                },
+                "note": {
+                  "$ref": "#/components/schemas/Label"
+                }
+              }
+            }
+          },
+          "unread": {
+            "type": "array",
+            "description": "Inputs that no rule used",
+            "items": {
+              "type": "string"
+            }
+          },
+          "steps": {
+            "type": "array",
+            "description": "The arithmetic, in order",
+            "items": {
+              "type": "object",
+              "required": ["of", "label", "amount"],
+              "properties": {
+                "of": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "label": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "amount": {
+                  "type": "string",
+                  "description": "Rupees"
+                }
+              }
+            }
+          },
+          "laws": {
+            "type": "array",
+            "description": "The provision behind each rule that ran",
+            "items": {
+              "type": "object",
+              "required": ["of", "law"],
+              "properties": {
+                "of": {
+                  "$ref": "#/components/schemas/Label"
+                },
+                "law": {
+                  "type": "string",
+                  "description": "The provision"
+                }
+              }
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "required": ["error", "meta"],
+        "properties": {
+          "error": {
+            "type": "object",
+            "description": "Some codes add details, such as the names of the inputs",
+            "required": ["code", "message"],
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "UNKNOWN_PROGRAM",
+                  "UNKNOWN_INPUT",
+                  "MISSING_INPUT",
+                  "INVALID_INPUT",
+                  "WRONG_TIME",
+                  "YEAR_NOT_COVERED",
+                  "NO_LAW_FOR_PERIOD",
+                  "LAW_CHANGES_WITHIN_PERIOD",
+                  "UNSUPPORTED_CASE",
+                  "BAD_REQUEST",
+                  "TOO_LARGE",
+                  "WRONG_TYPE",
+                  "TOO_MANY_REQUESTS",
+                  "METHOD_NOT_ALLOWED",
+                  "NOT_FOUND",
+                  "INTERNAL"
+                ]
+              },
+              "message": {
+                "$ref": "#/components/schemas/Label"
+              }
+            }
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        }
+      }
+    }
+  }
+}

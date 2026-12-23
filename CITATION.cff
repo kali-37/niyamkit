@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use Niyamkit in research, please cite it, and cite the laws it encodes as well.
+title: "Niyamkit: Nepal's tax and benefit rules as code"
+type: software
+license: Apache-2.0
+version: 0.1.0
+authors:
+  - name: The Niyamkit contributors

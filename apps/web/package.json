@@ -1,0 +1,19 @@
+{
+  "name": "@niyamkit/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Calculator that runs in the visitor's own browser",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@niyamkit/engine": "workspace:*",
+    "@niyamkit/nepal": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "8.4.5"
+  }
+}

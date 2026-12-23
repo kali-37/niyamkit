@@ -1,0 +1,272 @@
+{
+  "np.small_business_tax.param.flat_metro": {
+    "kind": "money",
+    "label": {
+      "en": "Flat tax, metropolitan or sub-metropolitan city",
+      "ne": "एकमुष्ट कर, महानगरपालिका वा उपमहानगरपालिका"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "7500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.flat_municipality": {
+    "kind": "money",
+    "label": {
+      "en": "Flat tax, municipality",
+      "ne": "एकमुष्ट कर, नगरपालिका"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "4000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.flat_other": {
+    "kind": "money",
+    "label": {
+      "en": "Flat tax, elsewhere",
+      "ne": "एकमुष्ट कर, अन्य क्षेत्र"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "2500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.turnover_low_margin": {
+    "kind": "bands",
+    "label": {
+      "en": "Tax on turnover: gas, cigarettes and other goods with a margin of up to 3%",
+      "ne": "कारोबारमा कर: ग्यास, चुरोटलगायत ३ प्रतिशतसम्म मार्जिनका वस्तु"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": [
+          {
+            "upTo": "3000000",
+            "rate": "0"
+          },
+          {
+            "upTo": "5000000",
+            "rate": "0.0025"
+          },
+          {
+            "upTo": null,
+            "rate": "0.003"
+          }
+        ],
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "pp.4-5"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.turnover_goods": {
+    "kind": "bands",
+    "label": {
+      "en": "Tax on turnover: other goods",
+      "ne": "कारोबारमा कर: अन्य वस्तु"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": [
+          {
+            "upTo": "3000000",
+            "rate": "0"
+          },
+          {
+            "upTo": "5000000",
+            "rate": "0.01"
+          },
+          {
+            "upTo": null,
+            "rate": "0.008"
+          }
+        ],
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "pp.4-5"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.turnover_services": {
+    "kind": "bands",
+    "label": {
+      "en": "Tax on turnover: services",
+      "ne": "कारोबारमा कर: सेवा व्यवसाय"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": [
+          {
+            "upTo": "3000000",
+            "rate": "0"
+          },
+          {
+            "upTo": null,
+            "rate": "0.02"
+          }
+        ],
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "pp.4-5"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.flat_turnover_limit": {
+    "kind": "money",
+    "label": {
+      "en": "Flat tax (D-01): highest yearly turnover",
+      "ne": "पूर्वानुमानित कर (D-01): अधिकतम कारोबार"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3000000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3, quoting s.4(4)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.flat_income_limit": {
+    "kind": "money",
+    "label": {
+      "en": "Flat tax (D-01): highest business income",
+      "ne": "पूर्वानुमानित कर (D-01): अधिकतम आय"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "300000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3, quoting s.4(4)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.turnover_limit": {
+    "kind": "money",
+    "label": {
+      "en": "Tax on turnover (D-02): highest yearly turnover",
+      "ne": "कारोबारको आधारमा लाग्ने कर (D-02): अधिकतम कारोबार"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "10000000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.4, quoting s.4(4ka)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.turnover_income_limit": {
+    "kind": "money",
+    "label": {
+      "en": "Tax on turnover (D-02): highest business income",
+      "ne": "कारोबारको आधारमा लाग्ने कर (D-02): अधिकतम आय"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "1000000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.4, quoting s.4(4ka)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.small_business_tax.param.professionals_may_use_flat_tax": {
+    "kind": "bool",
+    "label": {
+      "en": "May a professional use the flat tax, D-01?",
+      "ne": "पेसागत सेवाले एकमुष्ट कर (D-01) तिर्न मिल्छ?"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": true,
+        "status": "interpretation",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3, quoting s.4(4)"
+          }
+        ],
+        "note": {
+          "en": "The Act shuts professionals out of the tax on turnover (D-02) by name, and says nothing of the kind for the flat tax. A private site says that D-01 is closed to them too.",
+          "ne": "ऐनले पेसागत सेवालाई कारोबारको आधारमा लाग्ने कर (D-02) बाट नाम लिएरै बाहिर राख्छ, तर एकमुष्ट करबारे त्यस्तो भन्दैन। एउटा निजी साइटले D-01 पनि मिल्दैन भन्छ।"
+        }
+      }
+    ]
+  }
+}

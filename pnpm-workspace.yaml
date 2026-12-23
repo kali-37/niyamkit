@@ -1,0 +1,8 @@
+packages:
+  - packages/*
+  - apps/*
+# No package may run a script while it is being installed.
+ignoredBuiltDependencies:
+  - esbuild
+  - sharp
+  - workerd

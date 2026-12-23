@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": false,
+    "inlineSources": false,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "paths": {
+      "@niyamkit/engine": ["./packages/engine/src/index.ts"],
+      "@niyamkit/nepal": ["./packages/nepal/src/index.ts"],
+      "@niyamkit/watcher": ["./packages/watcher/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/test", "packages/*/scripts", "apps/*/test", "vitest.config.ts"]
+}

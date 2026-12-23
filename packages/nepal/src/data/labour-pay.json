@@ -1,0 +1,252 @@
+{
+  "np.labour_pay.param.overtime_rate": {
+    "kind": "ratio",
+    "label": {
+      "en": "Pay for overtime, as a multiple of basic pay",
+      "ne": "अतिरिक्त समयको पारिश्रमिक, आधारभूत पारिश्रमिकको गुणन"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "1.5",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "labour-act",
+            "locator": "s.31(1), p.15"
+          },
+          {
+            "source": "ord-15-2083",
+            "locator": "s.2, which leaves this section as it stood"
+          }
+        ]
+      }
+    ]
+  },
+  "np.labour_pay.param.overtime_week_limit": {
+    "kind": "int",
+    "label": {
+      "en": "Most hours of overtime in a week",
+      "ne": "हप्तामा अतिरिक्त समयको अधिकतम घण्टा"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "24",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "labour-act",
+            "locator": "s.30(1), p.15"
+          },
+          {
+            "source": "ord-15-2083",
+            "locator": "s.2, which leaves this section as it stood"
+          }
+        ]
+      }
+    ]
+  },
+  "np.labour_pay.param.hours_a_day": {
+    "kind": "int",
+    "label": {
+      "en": "Working hours in a day",
+      "ne": "दैनिक काम गर्ने घण्टा"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "8",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "labour-act",
+            "locator": "s.28(1), p.14"
+          },
+          {
+            "source": "ord-15-2083",
+            "locator": "s.2, which leaves this section as it stood"
+          }
+        ]
+      }
+    ]
+  },
+  "np.labour_pay.param.provident_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Provident fund: each side's share of basic pay",
+      "ne": "सञ्चय कोष: दुवै पक्षको योगदान, आधारभूत पारिश्रमिकको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "labour-act",
+            "locator": "s.52(1), p.21"
+          },
+          {
+            "source": "ord-15-2083",
+            "locator": "s.2, which leaves this section as it stood"
+          }
+        ]
+      }
+    ]
+  },
+  "np.labour_pay.param.gratuity_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Gratuity, share of basic pay",
+      "ne": "उपदान, आधारभूत पारिश्रमिकको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "0.0833",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "labour-act",
+            "locator": "s.53(1), p.22"
+          },
+          {
+            "source": "ord-15-2083",
+            "locator": "s.2, which leaves this section as it stood"
+          }
+        ]
+      }
+    ]
+  },
+  "np.labour_pay.param.paid_days": {
+    "kind": "int",
+    "label": {
+      "en": "Days that a month's pay is divided by to find a day's pay",
+      "ne": "एक दिनको पारिश्रमिक निकाल्न मासिक पारिश्रमिक भाग गर्ने दिन"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "26",
+        "status": "interpretation",
+        "force": "act",
+        "citations": [
+          {
+            "source": "labour-act",
+            "locator": "s.31(1), p.15, which names no divisor"
+          },
+          {
+            "source": "wage-notice-2082",
+            "locator": "monthly 19,550 and daily 754"
+          },
+          {
+            "source": "labour-rules",
+            "locator": "rules 77 and 78, which name no divisor either"
+          }
+        ],
+        "note": {
+          "en": "Neither the Act nor the Labour Rules say how to get from a month's pay to an hour's. The minimum wages for a month and for a day are 26 days apart, so 26 is used.",
+          "ne": "मासिक पारिश्रमिकबाट घण्टाको पारिश्रमिक कसरी निकाल्ने भन्ने न ऐनमा छ न श्रम नियमावलीमा। न्यूनतम मासिक र दैनिक पारिश्रमिकबीच २६ दिनको अनुपात भएकाले २६ लिइएको छ।"
+        },
+        "alternatives": [
+          {
+            "value": "30",
+            "why": {
+              "en": "If a month's pay is divided by 30 days",
+              "ne": "मासिक पारिश्रमिकलाई ३० दिनले भाग गर्ने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.labour_pay.param.least_basic": {
+    "kind": "money",
+    "label": {
+      "en": "Minimum wage for a month: basic pay",
+      "ne": "न्यूनतम मासिक आधारभूत पारिश्रमिक"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "12170",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "wage-notice-2082",
+            "locator": "p.5, table, row for a month"
+          },
+          {
+            "source": "wage-poster-2083",
+            "locator": "point 2, which repeats the amounts in December 2026"
+          }
+        ],
+        "note": {
+          "en": "In force from 1 Shrawan 2082 for all workers but those of tea estates. The Act has the wage reviewed every two years.",
+          "ne": "चिया बगानबाहेकका श्रमिकका लागि १ साउन २०८२ देखि लागू। ऐनअनुसार हरेक दुई वर्षमा पुनरावलोकन हुन्छ।"
+        }
+      }
+    ]
+  },
+  "np.labour_pay.param.least_total": {
+    "kind": "money",
+    "label": {
+      "en": "Minimum wage for a month, with the dearness allowance",
+      "ne": "महँगी भत्तासहित न्यूनतम मासिक पारिश्रमिक"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "19550",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "wage-notice-2082",
+            "locator": "p.5, table, row for a month"
+          },
+          {
+            "source": "wage-poster-2083",
+            "locator": "point 2, which repeats the amounts in December 2026"
+          }
+        ],
+        "note": {
+          "en": "In force from 1 Shrawan 2082 for all workers but those of tea estates. The Act has the wage reviewed every two years.",
+          "ne": "चिया बगानबाहेकका श्रमिकका लागि १ साउन २०८२ देखि लागू। ऐनअनुसार हरेक दुई वर्षमा पुनरावलोकन हुन्छ।"
+        }
+      }
+    ]
+  },
+  "np.labour_pay.param.least_basic_hour": {
+    "kind": "money",
+    "label": {
+      "en": "Minimum wage for an hour: basic pay",
+      "ne": "न्यूनतम प्रतिघण्टा आधारभूत पारिश्रमिक"
+    },
+    "entries": [
+      {
+        "years": ["2082/83", "2083/84"],
+        "value": "63",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "wage-notice-2082",
+            "locator": "p.5, table, row for an hour"
+          }
+        ],
+        "note": {
+          "en": "In force from 1 Shrawan 2082 for all workers but those of tea estates. The Act has the wage reviewed every two years.",
+          "ne": "चिया बगानबाहेकका श्रमिकका लागि १ साउन २०८२ देखि लागू। ऐनअनुसार हरेक दुई वर्षमा पुनरावलोकन हुन्छ।"
+        }
+      }
+    ]
+  }
+}

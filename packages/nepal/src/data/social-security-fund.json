@@ -1,0 +1,118 @@
+{
+  "np.ssf.param.employee_rate": {
+    "kind": "ratio",
+    "label": {
+      "en": "Social Security Fund: employee's share",
+      "ne": "सामाजिक सुरक्षा कोष: श्रमिकको योगदान"
+    },
+    "entries": [
+      {
+        "from": "2023-07-17",
+        "to": "2025-04-14",
+        "value": "0.11",
+        "status": "secondary",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ssf-pioneer",
+            "locator": "contribution table"
+          }
+        ],
+        "note": {
+          "en": "The rule of the Fund was read as it stands since 1 Baisakh 2082. For the time before, the split comes from a law firm.",
+          "ne": "कोषको कार्यविधि १ वैशाख २०८२ देखिको रूपमा पढिएको हो। त्यसअघिको बाँडफाँट कानुन फर्मको स्रोतबाट लिइएको हो।"
+        }
+      },
+      {
+        "from": "2025-04-14",
+        "to": "2027-07-17",
+        "value": "0.11",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ssf-procedure",
+            "locator": "s.25, p.17, as changed by the 4th amendment"
+          }
+        ]
+      }
+    ]
+  },
+  "np.ssf.param.employer_rate": {
+    "kind": "ratio",
+    "label": {
+      "en": "Social Security Fund: employer's share",
+      "ne": "सामाजिक सुरक्षा कोष: रोजगारदाताको योगदान"
+    },
+    "entries": [
+      {
+        "from": "2023-07-17",
+        "to": "2025-04-14",
+        "value": "0.2",
+        "status": "secondary",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ssf-pioneer",
+            "locator": "contribution table"
+          }
+        ],
+        "note": {
+          "en": "The rule of the Fund was read as it stands since 1 Baisakh 2082. For the time before, the split comes from a law firm.",
+          "ne": "कोषको कार्यविधि १ वैशाख २०८२ देखिको रूपमा पढिएको हो। त्यसअघिको बाँडफाँट कानुन फर्मको स्रोतबाट लिइएको हो।"
+        }
+      },
+      {
+        "from": "2025-04-14",
+        "to": "2027-07-17",
+        "value": "0.2",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ssf-procedure",
+            "locator": "s.25, p.17, as changed by the 4th amendment"
+          }
+        ]
+      }
+    ]
+  },
+  "np.ssf.param.floor_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Contribution base: smallest share of total pay",
+      "ne": "योगदानयोग्य आय: कुल पारिश्रमिकको न्यूनतम हिस्सा"
+    },
+    "entries": [
+      {
+        "from": "2023-07-17",
+        "to": "2026-12-08",
+        "value": "0",
+        "status": "interpretation",
+        "force": "assumption",
+        "citations": [],
+        "note": {
+          "en": "No floor was found before Ordinance 16 of 2083.",
+          "ne": "२०८३ को अध्यादेश नं. १६ अघि न्यूनतम सीमा भेटिएन।"
+        }
+      },
+      {
+        "from": "2026-12-08",
+        "to": "2027-07-17",
+        "value": "0.6",
+        "status": "official",
+        "force": "ordinance",
+        "citations": [
+          {
+            "source": "ord-16-2083",
+            "locator": "s.4, new s.7(1ka), p.2"
+          }
+        ],
+        "note": {
+          "en": "In force from 22 Mangsir 2083. An ordinance lapses 60 days after both Houses of Parliament meet unless they pass it. Which allowances count as pay is not settled.",
+          "ne": "२२ मंसिर २०८३ देखि लागू। संसद्का दुवै सदनले पारित नगरे बैठक बसेको ६० दिनपछि अध्यादेश निष्क्रिय हुन्छ। पारिश्रमिकमा कुन भत्ता गनिन्छ भन्ने टुङ्गो छैन।"
+        }
+      }
+    ]
+  }
+}

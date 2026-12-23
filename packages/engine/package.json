@@ -1,0 +1,25 @@
+{
+  "name": "@niyamkit/engine",
+  "version": "0.1.0",
+  "description": "Exact, dated and explainable rules-as-code engine with no dependencies",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

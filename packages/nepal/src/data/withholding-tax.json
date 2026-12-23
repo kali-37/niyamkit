@@ -1,0 +1,716 @@
+{
+  "np.withholding_tax.param.rate_interest_from_bank": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Interest from a bank, cooperative or bond, to a person outside a business",
+      "ne": "कर कट्टी: बैंक, सहकारी वा ऋणपत्रबाट व्यक्तिले व्यवसायबाहेक पाउने ब्याज"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.06",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(3)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_other_interest": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Other interest",
+      "ne": "कर कट्टी: अन्य ब्याज"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.15",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_dividend": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Dividend",
+      "ne": "कर कट्टी: लाभांश"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.05",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(2)(ka)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_service_fee": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Service fee, commission, royalty or sales bonus",
+      "ne": "कर कट्टी: सेवा शुल्क, कमिसन, रोयल्टी वा बिक्री बोनस"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.15",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_service_fee_vat": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Service fee, provider registered for VAT",
+      "ne": "कर कट्टी: सेवा शुल्क, मूल्य अभिवृद्धि करमा दर्ता भएकोलाई"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.015",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(4)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_contract": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Contract",
+      "ne": "कर कट्टी: ठेक्का वा करार"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.015",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.3, s.89(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_meeting": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Meeting allowance",
+      "ne": "कर कट्टी: बैठक भत्ता"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.15",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1), 92(1)(ja)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_teaching": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Occasional teaching, or setting and marking exams",
+      "ne": "कर कट्टी: पटके अध्यापन, प्रश्नपत्र तयारी वा उत्तरपुस्तिका जाँच"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.15",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1), 92(1)(ja)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_house_rent_to_person": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: House rent paid to a person",
+      "ne": "कर कट्टी: प्राकृतिक व्यक्तिलाई तिरेको घर बहाल"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.3, s.88(1)(5)(kha)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_land_rent_to_person": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Rent of land paid to a person",
+      "ne": "कर कट्टी: प्राकृतिक व्यक्तिलाई तिरेको जग्गा भाडा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(5), and p.5, s.92 (kha)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_other_rent": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Other rent",
+      "ne": "कर कट्टी: अन्य भाडा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(5)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_vehicle_rent": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Vehicle hire, owner not registered for VAT",
+      "ne": "कर कट्टी: सवारी साधन भाडा, मूल्य अभिवृद्धि करमा दर्ता नभएकोलाई"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(5), and p.6, s.92 (ta)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_vehicle_rent_vat": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Vehicle hire, owner registered for VAT",
+      "ne": "कर कट्टी: सवारी साधन भाडा, मूल्य अभिवृद्धि करमा दर्ता भएकोलाई"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.015",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(5)(ka)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_transport": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Carrying goods, or hire of a goods vehicle",
+      "ne": "कर कट्टी: ढुवानी सेवा वा ढुवानी साधनको भाडा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.025",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(1)(8)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_transport_vat": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Carrying goods, provider registered for VAT",
+      "ne": "कर कट्टी: ढुवानी, मूल्य अभिवृद्धि करमा दर्ता भएकोलाई"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.015",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(1)(8), proviso"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_insurance_agent": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Commission of an insurance agent",
+      "ne": "कर कट्टी: बीमा अभिकर्ताको सेवा शुल्क वा कमिसन"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.2",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(1)(14)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_literary_royalty": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Royalty for a literary work",
+      "ne": "कर कट्टी: साहित्यिक लेख वा रचनाको रोयल्टी"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.015",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(1)(13)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_press_article": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Article in a newspaper or magazine",
+      "ne": "कर कट्टी: पत्रपत्रिकामा प्रकाशित लेख रचना"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.3, s.88(4)(ka1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_retirement_payment": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Lump sum from the government or an approved retirement fund",
+      "ne": "कर कट्टी: सरकार वा स्वीकृत अवकाश कोषबाट अवकाश भुक्तानी"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.05",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_life_insurance_gain": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Gain from life insurance",
+      "ne": "कर कट्टी: लगानी (जीवन) बीमाको लाभ"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.05",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(2)(kha)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_windfall": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Windfall, such as a lottery win",
+      "ne": "कर कट्टी: आकस्मिक लाभ, जस्तै चिट्ठा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.25",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88ka(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_prize": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Prize for literature, art, sport, science or public service",
+      "ne": "कर कट्टी: साहित्य, कला, खेलकुद, विज्ञान वा सार्वजनिक सेवाको पुरस्कार"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.25",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.3, s.88ka(2)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_land_gain_long": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Gain on land or a house owned for 5 years or more",
+      "ne": "कर कट्टी: ५ वर्ष वा बढी स्वामित्वको जग्गा वा घरको लाभ"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.075",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.4, s.95ka(5)(ka)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_land_gain_short": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Gain on land or a house owned for less than 5 years",
+      "ne": "कर कट्टी: ५ वर्षभन्दा कम स्वामित्वको जग्गा वा घरको लाभ"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.4, s.95ka(5)(kha)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_unlisted_share_gain": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Gain on shares that are not listed, for a resident person",
+      "ne": "कर कट्टी: सूचीकृत नभएको सेयरको लाभ, बासिन्दा प्राकृतिक व्यक्ति"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.4, s.95ka(2)(kha)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_foreign_school_fee": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Fees paid to a foreign school or university",
+      "ne": "कर कट्टी: विदेशी विद्यालय वा विश्वविद्यालयलाई शुल्क"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.05",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.2, s.88(1)(11)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_language_test_fee": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Fee for a language test to study abroad",
+      "ne": "कर कट्टी: विदेशमा पढ्न दिइने भाषा परीक्षाको शुल्क"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.15",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.4, s.95ka(6ka)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_online_sale": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Sale through an online shop's platform",
+      "ne": "कर कट्टी: अनलाइन व्यापार प्लेटफर्ममार्फत बिक्री"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.01",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.5, s.95ka(6nga)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.rate_ride_sharing": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax withheld: Rides given through a ride-sharing platform",
+      "ne": "कर कट्टी: राइड सेयरिङ प्लेटफर्ममार्फत सेवा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.01",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.5, s.95ka(6cha)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.contract_threshold": {
+    "kind": "money",
+    "label": {
+      "en": "Contracts: nothing is withheld up to",
+      "ne": "ठेक्का वा करार: यति रकमसम्म कर कट्टी हुँदैन"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "50000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.3, s.89(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.meeting_final_limit": {
+    "kind": "money",
+    "label": {
+      "en": "Meeting allowance: the tax is final up to, per meeting",
+      "ne": "बैठक भत्ता: प्रति बैठक यति रकमसम्म कर अन्तिम हुन्छ"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "20000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.6, s.92(1)(ja)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.prize_exempt": {
+    "kind": "money",
+    "label": {
+      "en": "Prizes: nothing is withheld up to",
+      "ne": "पुरस्कार: यति रकमसम्म कर कट्टी हुँदैन"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "500000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.3, s.88ka(2)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.retirement_exempt_amount": {
+    "kind": "money",
+    "label": {
+      "en": "Retirement lump sum: smallest part without tax",
+      "ne": "अवकाश भुक्तानी: कर नलाग्ने न्यूनतम रकम"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "500000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(1)"
+          }
+        ]
+      }
+    ]
+  },
+  "np.withholding_tax.param.retirement_exempt_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Retirement lump sum: share without tax, if larger",
+      "ne": "अवकाश भुक्तानी: कर नलाग्ने हिस्सा, बढी भए"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.5",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-withholding-2083",
+            "locator": "p.1, s.88(1)(1)"
+          }
+        ]
+      }
+    ]
+  }
+}

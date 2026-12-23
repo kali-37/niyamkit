@@ -1,0 +1,81 @@
+name: Law watch
+on:
+  schedule:
+    # 06:10 in Nepal, before offices open.
+    - cron: "25 0 * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency: law-watch
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # only to keep the state on the branch "watch-state"
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec tsc -b packages/watcher
+      # Only the steps that talk to GitHub get the token, never the one that reads foreign pages.
+      - name: Get the state of the last run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          found=0
+          git ls-remote --exit-code origin refs/heads/watch-state > /dev/null || found=$?
+          case "$found" in
+            0)
+              git fetch --depth 1 origin watch-state
+              git worktree add -B watch-state .watch FETCH_HEAD
+              ;;
+            # 2 means that there is no such branch. Any other answer is a fault, not a first run.
+            2) git worktree add --orphan -b watch-state .watch ;;
+            *) exit "$found" ;;
+          esac
+      - name: Look at the government sites
+        id: look
+        # Below the limit of the job, so that a hang still leaves time for the steps after it.
+        timeout-minutes: 8
+        run: node packages/watcher/dist/cli.js --state .watch
+      # The text comes from other people's sites. It goes through files and never into a command.
+      - name: Open an issue when there is something to check
+        id: issue
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s .watch/issue.json ]; then
+            jq -r .body .watch/issue.json > body.md
+            gh issue create --title "$(jq -r .title .watch/issue.json)" --body-file body.md
+          fi
+      # News that could not be reported must stay new, so then the old state is kept.
+      - name: Keep the state
+        if: ${{ !cancelled() && steps.issue.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: .watch
+        run: |
+          rm -f issue.json ./*.new
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Look at the government sites"
+          git push origin watch-state
+      - name: Say so when the watcher itself fails
+        if: ${{ failure() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Law watch did not finish"
+          open=$(gh issue list --state open --search "$title in:title" --json number --jq length)
+          if [ "$open" = 0 ]; then gh issue create --title "$title" --body "See $RUN"; fi

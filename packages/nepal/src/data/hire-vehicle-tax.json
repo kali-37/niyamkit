@@ -1,0 +1,605 @@
+{
+  "np.hire_vehicle_tax.param.amount_car_1300": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Car, jeep, van or microbus, up to 1,300 cc",
+      "ne": "भाडाका सवारीको वार्षिक कर: कार, जिप, भ्यान वा माइक्रोबस, १३०० सीसीसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "5500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "6500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_car_2000": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Car, jeep, van or microbus, up to 2,000 cc",
+      "ne": "भाडाका सवारीको वार्षिक कर: कार, जिप, भ्यान वा माइक्रोबस, २००० सीसीसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "6000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "7000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_car_2900": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Car, jeep, van or microbus, up to 2,900 cc",
+      "ne": "भाडाका सवारीको वार्षिक कर: कार, जिप, भ्यान वा माइक्रोबस, २९०० सीसीसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "6500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "7500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_car_4000": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Car, jeep, van or microbus, up to 4,000 cc",
+      "ne": "भाडाका सवारीको वार्षिक कर: कार, जिप, भ्यान वा माइक्रोबस, ४००० सीसीसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "8000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "9500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_car_above_4000": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Car, jeep, van or microbus, above 4,000 cc",
+      "ne": "भाडाका सवारीको वार्षिक कर: कार, जिप, भ्यान वा माइक्रोबस, ४००० सीसीभन्दा माथि"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "9000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "11000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_small_truck": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Mini truck, minibus or water tanker",
+      "ne": "भाडाका सवारीको वार्षिक कर: मिनीट्रक, मिनीबस वा पानी ट्याङ्कर"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "8000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "9500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_mini_tipper": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Mini tipper",
+      "ne": "भाडाका सवारीको वार्षिक कर: मिनी टिपर"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "9000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "11000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_truck_or_bus": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Truck or bus",
+      "ne": "भाडाका सवारीको वार्षिक कर: ट्रक वा बस"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "10500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "12500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_heavy_machine": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Dozer, excavator, loader, roller or crane",
+      "ne": "भाडाका सवारीको वार्षिक कर: डोजर, एक्साभेटर, लोडर, रोलर वा क्रेन"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "15500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "17500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_oil_tanker": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Oil tanker, gas bullet or tipper",
+      "ne": "भाडाका सवारीको वार्षिक कर: तेल ट्याङ्कर, ग्यास बुलेट वा टिपर"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "15500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "17500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_tractor": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Tractor",
+      "ne": "भाडाका सवारीको वार्षिक कर: ट्र्याक्टर"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "2500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_power_tiller": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Power tiller",
+      "ne": "भाडाका सवारीको वार्षिक कर: पावर टिलर"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "2000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_three_wheeler": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Auto rickshaw, three-wheeler or tempo",
+      "ne": "भाडाका सवारीको वार्षिक कर: अटो रिक्सा, थ्री ह्विलर वा टेम्पो"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "2500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_electric_50": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Electric vehicle, up to 50 kW",
+      "ne": "भाडाका सवारीको वार्षिक कर: विद्युतीय सवारी, ५० किलोवाटसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "3000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "4000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_electric_125": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Electric vehicle, up to 125 kW",
+      "ne": "भाडाका सवारीको वार्षिक कर: विद्युतीय सवारी, १२५ किलोवाटसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "4000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "5000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_electric_200": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Electric vehicle, up to 200 kW",
+      "ne": "भाडाका सवारीको वार्षिक कर: विद्युतीय सवारी, २०० किलोवाटसम्म"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "6000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "7500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_electric_above_200": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Electric vehicle, above 200 kW",
+      "ne": "भाडाका सवारीको वार्षिक कर: विद्युतीय सवारी, २०० किलोवाटभन्दा माथि"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "7500",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(13), pp.161-162 and endnote 445"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "9500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_e_rickshaw": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Electric rickshaw",
+      "ne": "भाडाका सवारीको वार्षिक कर: विद्युतीय ई-रिक्सा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3500",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.hire_vehicle_tax.param.amount_two_wheeler": {
+    "kind": "money",
+    "label": {
+      "en": "Yearly tax for each hire vehicle: Two-wheeler",
+      "ne": "भाडाका सवारीको वार्षिक कर: दुई पाङ्ग्रे सवारी"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.6"
+          }
+        ]
+      }
+    ]
+  }
+}

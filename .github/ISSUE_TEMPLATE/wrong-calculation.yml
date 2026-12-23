@@ -1,0 +1,32 @@
+name: Wrong calculation | गलत नतिजा
+description: A result does not match the law or your payslip
+title: "Wrong result: "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: Do not post real incomes, PAN or documents. Change the numbers first. You may write in Nepali. वास्तविक आय, स्थायी लेखा नम्बर वा कागजात नराख्नुहोस्। नेपालीमा लेख्न सकिन्छ।
+  - type: input
+    id: year
+    attributes:
+      label: Fiscal year or date | आर्थिक वर्ष वा मिति
+      placeholder: 2083/84
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: What did you enter? | के भर्नुभयो?
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: What did you get, and what did you expect? | के नतिजा आयो, के हुनुपर्थ्यो?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Why is your result right? | तपाईंको नतिजा किन सही हो?
+      description: The section of the law, a notice or an example of the tax office. A link helps most.

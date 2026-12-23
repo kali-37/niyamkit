@@ -1,0 +1,497 @@
+{
+  "$comment": "Amounts are rupees as text. basis: official = printed by the tax office; published = printed by a named third party; derived = worked out by this project from the cited law.",
+  "cases": [
+    {
+      "name": "Taxable income of 60 lakh, one table for all",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "6000000"
+      },
+      "expect": {
+        "tax": "1245000.00"
+      },
+      "basis": "official",
+      "origin": "IRD rate sheet for 2083/84, page 1, worked total"
+    },
+    {
+      "name": "Couple, taxable income of 60 lakh",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "couple",
+        "employment_income": "6000000"
+      },
+      "expect": {
+        "tax": "1245000.00"
+      },
+      "basis": "official",
+      "origin": "IRD rate sheet for 2083/84, page 1, worked total"
+    },
+    {
+      "name": "60 lakh salary with 5 lakh in a fund",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "6000000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "500000"
+      },
+      "expect": {
+        "taxable_income": "5500000.00",
+        "tax": "1660000.00"
+      },
+      "basis": "published",
+      "origin": "https://bakertilly.com.np/storage/download/1750310698_Tax_Fact_2025-2026.pdf"
+    },
+    {
+      "name": "Taxable income of 60 lakh, single",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "6000000"
+      },
+      "expect": {
+        "tax": "1855000.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Taxable income of 60 lakh, couple",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "couple",
+        "employment_income": "6000000"
+      },
+      "expect": {
+        "tax": "1826000.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Taxable income of 11 lakh, single",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1100000"
+      },
+      "expect": {
+        "tax": "115000.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Taxable income of 11 lakh, couple",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "couple",
+        "employment_income": "1100000"
+      },
+      "expect": {
+        "tax": "86000.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Taxable income of 5,34,000 without a fund",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "534000"
+      },
+      "expect": {
+        "tax": "8400.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Social Security Fund member, 12 lakh salary, 1,32,000 paid in",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "132000"
+      },
+      "expect": {
+        "taxable_income": "1068000.00",
+        "tax": "100400.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Social Security Fund member who also saves in CIT",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "232000"
+      },
+      "expect": {
+        "taxable_income": "968000.00",
+        "tax": "73600.00"
+      },
+      "basis": "published",
+      "origin": "https://kharchapatra.com/blog/nepal-income-tax-brackets-2082-83"
+    },
+    {
+      "name": "Taxable income of 12 lakh",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000"
+      },
+      "expect": {
+        "tax": "30000.00"
+      },
+      "basis": "published",
+      "origin": "https://nepalhrm.com/blog/nepal-income-tax-slabs-2083-84/"
+    },
+    {
+      "name": "Taxable income of 20 lakh",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2000000"
+      },
+      "expect": {
+        "tax": "160000.00"
+      },
+      "basis": "published",
+      "origin": "https://nepalhrm.com/blog/nepal-income-tax-slabs-2083-84/"
+    },
+    {
+      "name": "Provident fund and CIT do not waive the first band",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1500000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "372000"
+      },
+      "expect": {
+        "taxable_income": "1128000.00",
+        "tax": "22800.00"
+      },
+      "basis": "published",
+      "origin": "https://nepalhrm.com/blog/nepal-income-tax-slabs-2083-84/",
+      "note": "The source gives the taxable income; salary and savings were chosen to reach it."
+    },
+    {
+      "name": "Social Security Fund waives the first band",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1500000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "379200"
+      },
+      "expect": {
+        "taxable_income": "1120800.00",
+        "tax": "12080.00"
+      },
+      "basis": "published",
+      "origin": "https://nepalhrm.com/blog/nepal-income-tax-slabs-2083-84/",
+      "note": "The source gives the taxable income; salary and savings were chosen to reach it."
+    },
+    {
+      "name": "Contribution below both limits is deducted in full",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2100000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "400000"
+      },
+      "expect": {
+        "retirement_deduction": "400000.00"
+      },
+      "basis": "published",
+      "origin": "https://rigohr.com/employee-tax-2083-84-nepal/"
+    },
+    {
+      "name": "Contribution is cut to one third of income",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "450000"
+      },
+      "expect": {
+        "retirement_deduction": "400000.00"
+      },
+      "basis": "published",
+      "origin": "https://hajirhr.com/ssf-tax-deduction-in-nepal/"
+    },
+    {
+      "name": "Disability deduction is half of the first band",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2000000",
+        "is_disabled": true
+      },
+      "expect": {
+        "taxable_income": "1500000.00",
+        "tax": "60000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "Woman with only a salary, and a medical credit",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2000000",
+        "is_woman": true,
+        "medical_expenses": "10000"
+      },
+      "expect": {
+        "women_rebate": "16000.00",
+        "medical_credit": "1500.00",
+        "tax": "142500.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "Salary of 24 lakh with the employer's fund contribution on top",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2880000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "744000"
+      },
+      "expect": {
+        "retirement_deduction": "500000.00",
+        "taxable_income": "2380000.00",
+        "tax": "226000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "The same salary a year earlier",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2880000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "744000"
+      },
+      "expect": {
+        "tax": "516800.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "Pension only: no first-band tax",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "0",
+        "pension_income": "1200000"
+      },
+      "expect": {
+        "total_deductions": "250000.00",
+        "taxable_income": "950000.00",
+        "tax": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "Every deduction at its cap",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "6000000",
+        "remote_area": "a",
+        "life_premium": "90000",
+        "health_premium": "90000",
+        "building_premium": "90000",
+        "education_fees": "900000"
+      },
+      "expect": {
+        "total_deductions": "145000.00",
+        "taxable_income": "5855000.00",
+        "tax": "1202950.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "Education fees count for nothing before 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "education_fees": "100000"
+      },
+      "expect": {
+        "total_deductions": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "No income, no tax",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "0"
+      },
+      "expect": {
+        "tax": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "The tax office's own example: 2 lakh to the reconstruction fund",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1500000",
+        "relief_fund_gifts": "200000"
+      },
+      "expect": {
+        "taxable_income": "1300000.00"
+      },
+      "basis": "official",
+      "origin": "IRD information booklet on the Finance Act 2083, pp.13-14"
+    },
+    {
+      "name": "A gift to charity stops at 5% of income after the retirement deduction",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "3000000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "600000",
+        "charity_gifts": "200000"
+      },
+      "expect": {
+        "retirement_deduction": "500000.00",
+        "total_deductions": "625000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "A gift to charity stops at 1 lakh up to 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "8000000",
+        "charity_gifts": "500000"
+      },
+      "expect": {
+        "total_deductions": "100000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "A gift to charity stops at 3 lakh from 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "8000000",
+        "charity_gifts": "500000"
+      },
+      "expect": {
+        "total_deductions": "300000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "A relief-fund gift larger than the income leaves no tax",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "relief_fund_gifts": "9000000"
+      },
+      "expect": {
+        "total_deductions": "1200000.00",
+        "tax": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Act"
+    },
+    {
+      "name": "A car and a house from the employer, each cut to whole rupees",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2000000",
+        "employer_car": true,
+        "employer_house": true,
+        "drawn_salary": "1200333"
+      },
+      "expect": {
+        "assessable_income": "2030007.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Income Tax Rules"
+    },
+    {
+      "name": "A car alone adds half a percent of the salary drawn",
+      "program": "income-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2000000",
+        "employer_car": true,
+        "drawn_salary": "2000000"
+      },
+      "expect": {
+        "assessable_income": "2010000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Income Tax Rules"
+    }
+  ]
+}

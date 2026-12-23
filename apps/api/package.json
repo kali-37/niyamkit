@@ -1,0 +1,20 @@
+{
+  "name": "@niyamkit/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HTTP API and static site on one Cloudflare Worker",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "bundle": "wrangler deploy --dry-run --outdir dist/bundle"
+  },
+  "dependencies": {
+    "@niyamkit/engine": "workspace:*",
+    "@niyamkit/nepal": "workspace:*",
+    "hono": "5.0.5"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

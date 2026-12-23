@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.wrangler/
+.dev.vars
+.env*
+*.tsbuildinfo
+__pycache__/
+dist-types/
+.watch/

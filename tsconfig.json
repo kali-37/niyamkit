@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/engine" },
+    { "path": "packages/nepal" },
+    { "path": "packages/watcher" },
+    { "path": "apps/api" },
+    { "path": "apps/web" }
+  ]
+}

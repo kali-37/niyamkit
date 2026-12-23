@@ -1,0 +1,360 @@
+{
+  "np.social_allowance.param.amount_senior": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Senior citizen",
+      "ne": "मासिक भत्ता: ज्येष्ठ नागरिक"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "4000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 1"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 1"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.age_senior": {
+    "kind": "int",
+    "label": {
+      "en": "Smallest age: Senior citizen",
+      "ne": "न्यूनतम उमेर: ज्येष्ठ नागरिक"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "70",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 1"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 1"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_senior_dalit_or_karnali": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Dalit senior, or senior of a former Karnali district",
+      "ne": "मासिक भत्ता: दलित वा साविक कर्णालीका ज्येष्ठ नागरिक"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "2660",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, rows 2 and 3"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.age_senior_dalit_or_karnali": {
+    "kind": "int",
+    "label": {
+      "en": "Smallest age: Dalit senior, or senior of a former Karnali district",
+      "ne": "न्यूनतम उमेर: दलित वा साविक कर्णालीका ज्येष्ठ नागरिक"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "60",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, rows 2 and 3"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_single_woman": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Single woman",
+      "ne": "मासिक भत्ता: एकल महिला"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "2660",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 4"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 3"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.age_single_woman": {
+    "kind": "int",
+    "label": {
+      "en": "Smallest age: Single woman",
+      "ne": "न्यूनतम उमेर: एकल महिला"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "60",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 4"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 3"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_widow": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Widow",
+      "ne": "मासिक भत्ता: विधवा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "2660",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 5"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 4"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_full_disability": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Full disability (red card)",
+      "ne": "मासिक भत्ता: पूर्ण अपाङ्गता (रातो कार्ड)"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3990",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 6"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 5"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_severe_disability": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Severe disability (blue card)",
+      "ne": "मासिक भत्ता: अति अशक्त अपाङ्गता (नीलो कार्ड)"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "2128",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 7"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_endangered_group": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Endangered indigenous group",
+      "ne": "मासिक भत्ता: लोपोन्मुख आदिवासी/जनजाति"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "3990",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 8"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 7"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_child": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Child under five in a listed district",
+      "ne": "मासिक भत्ता: तोकिएको जिल्लाका पाँच वर्षमुनिका बालबालिका"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "532",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 10"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 8"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.amount_dalit_child": {
+    "kind": "money",
+    "label": {
+      "en": "Monthly allowance: Child under five in a Dalit family",
+      "ne": "मासिक भत्ता: दलित परिवारका पाँच वर्षमुनिका बालबालिका"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "1000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 9"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "last row"
+          }
+        ],
+        "note": {
+          "en": "Raised for this year; it was Rs 532. The table of the ministry shows both amounts for Dalit families, the budget only this one.",
+          "ne": "यस वर्ष बढाइएको; पहिले रु. ५३२ थियो। मन्त्रालयको तालिकामा दलित परिवारका लागि दुवै रकम छन्, बजेटमा यही मात्र।"
+        }
+      }
+    ]
+  },
+  "np.social_allowance.param.child_age_limit": {
+    "kind": "int",
+    "label": {
+      "en": "Child nutrition grant: age at which it ends",
+      "ne": "बाल पोषण अनुदान पाउन छाड्ने उमेर"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "5",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, rows 9 and 10"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 8"
+          }
+        ]
+      }
+    ]
+  },
+  "np.social_allowance.param.most_children": {
+    "kind": "int",
+    "label": {
+      "en": "Child nutrition grant: most children of one mother",
+      "ne": "बाल पोषण अनुदान: एउटै आमाका अधिकतम सन्तान"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "2",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "citizens-budget-2083",
+            "locator": "p.33, row 10"
+          },
+          {
+            "source": "mowcsc-allowance",
+            "locator": "row 8"
+          }
+        ],
+        "note": {
+          "en": "The budget names this limit for the listed districts, the table of the ministry for Dalit families too.",
+          "ne": "बजेटले यो सीमा तोकिएका जिल्लाका लागि र मन्त्रालयको तालिकाले दलित परिवारका लागि पनि उल्लेख गरेको छ।"
+        }
+      }
+    ]
+  }
+}

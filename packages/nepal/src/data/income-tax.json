@@ -1,0 +1,1352 @@
+{
+  "np.income_tax.param.bands_single": {
+    "kind": "bands",
+    "label": {
+      "en": "Tax bands, individual",
+      "ne": "कर दर, एकल"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": [
+          {
+            "upTo": "500000",
+            "rate": "0.01"
+          },
+          {
+            "upTo": "700000",
+            "rate": "0.1"
+          },
+          {
+            "upTo": "1000000",
+            "rate": "0.2"
+          },
+          {
+            "upTo": "2000000",
+            "rate": "0.3"
+          },
+          {
+            "upTo": "5000000",
+            "rate": "0.36"
+          },
+          {
+            "upTo": null,
+            "rate": "0.39"
+          }
+        ],
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(1), p.157"
+          }
+        ],
+        "note": {
+          "en": "The endnotes that were read (pp.228-244) show no change of this scale by the Finance Acts of 2081 and 2082. The heading of endnote 424 was not seen.",
+          "ne": "पढिएका टिप्पणी (पृ. २२८-२४४) अनुसार २०८१ र २०८२ का आर्थिक ऐनले यो दर बदलेका छैनन्। टिप्पणी ४२४ को शीर्षक भने हेरिएको छैन।"
+        }
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": [
+          {
+            "upTo": "1000000",
+            "rate": "0.01"
+          },
+          {
+            "upTo": "1500000",
+            "rate": "0.1"
+          },
+          {
+            "upTo": "2500000",
+            "rate": "0.2"
+          },
+          {
+            "upTo": "4000000",
+            "rate": "0.27"
+          },
+          {
+            "upTo": null,
+            "rate": "0.29"
+          }
+        ],
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(ka), p.198"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.1"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.bands_couple": {
+    "kind": "bands",
+    "label": {
+      "en": "Tax bands, couple",
+      "ne": "कर दर, दम्पती"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": [
+          {
+            "upTo": "600000",
+            "rate": "0.01"
+          },
+          {
+            "upTo": "800000",
+            "rate": "0.1"
+          },
+          {
+            "upTo": "1100000",
+            "rate": "0.2"
+          },
+          {
+            "upTo": "2000000",
+            "rate": "0.3"
+          },
+          {
+            "upTo": "5000000",
+            "rate": "0.36"
+          },
+          {
+            "upTo": null,
+            "rate": "0.39"
+          }
+        ],
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(2), p.158"
+          }
+        ],
+        "note": {
+          "en": "The endnotes that were read (pp.228-244) show no change of this scale by the Finance Acts of 2081 and 2082. The heading of endnote 424 was not seen.",
+          "ne": "पढिएका टिप्पणी (पृ. २२८-२४४) अनुसार २०८१ र २०८२ का आर्थिक ऐनले यो दर बदलेका छैनन्। टिप्पणी ४२४ को शीर्षक भने हेरिएको छैन।"
+        }
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": [
+          {
+            "upTo": "1000000",
+            "rate": "0.01"
+          },
+          {
+            "upTo": "1500000",
+            "rate": "0.1"
+          },
+          {
+            "upTo": "2500000",
+            "rate": "0.2"
+          },
+          {
+            "upTo": "4000000",
+            "rate": "0.27"
+          },
+          {
+            "upTo": null,
+            "rate": "0.29"
+          }
+        ],
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(ka) and (kha), p.198"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.1"
+          }
+        ],
+        "note": {
+          "en": "The separate table for couples was repealed. One person and a couple now share one table.",
+          "ne": "दम्पतीको छुट्टै तालिका हटाइयो। अब एकल र दम्पतीको एउटै तालिका छ।"
+        }
+      }
+    ]
+  },
+  "np.income_tax.param.epf_or_cit_waives_first_band": {
+    "kind": "bool",
+    "label": {
+      "en": "Does saving only in the Provident Fund, CIT or another fund remove the first-band tax?",
+      "ne": "सञ्चय कोष वा नागरिक लगानी कोषमा मात्र बचत गर्दा पहिलो स्ल्याबको कर हट्ने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2083/84"],
+        "value": false,
+        "status": "interpretation",
+        "force": "assumption",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(1)(ka) proviso, p.157"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.1 note"
+          },
+          {
+            "source": "pension-fund-act",
+            "locator": "ss.2(nga), 3, 4 and 9: a body of its own, for permanent staff of the state"
+          }
+        ],
+        "note": {
+          "en": "The waiver names a pension fund and the contribution-based Social Security Fund. The Pension Fund is a body of its own under an Act of 2075, and not the Provident Fund or CIT, so this project reads the waiver as not covering those two.",
+          "ne": "छुटमा निवृत्तभरण कोष र योगदानमा आधारित सामाजिक सुरक्षा कोषको मात्र नाम छ। निवृत्तभरण कोष २०७५ को ऐनले बनाएको छुट्टै संस्था हो, सञ्चय कोष वा नागरिक लगानी कोष होइन। त्यसैले यी दुई छुटमा नपर्ने अर्थ लगाइएको छ।"
+        },
+        "alternatives": [
+          {
+            "value": true,
+            "why": {
+              "en": "If the waiver also covers people who save in a provident fund",
+              "ne": "सञ्चय कोषमा बचत गर्नेले पनि छुट पाउने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.salary_fills_first_band_first": {
+    "kind": "bool",
+    "label": {
+      "en": "Do deductions reduce the pension before the salary?",
+      "ne": "कट्टीले तलबभन्दा पहिले निवृत्तभरण घटाउने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2083/84"],
+        "value": true,
+        "status": "interpretation",
+        "force": "assumption",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(1)(ka), p.157"
+          }
+        ],
+        "note": {
+          "en": "The first band taxes only salary. The law does not say which income the deductions reduce first when a person has both.",
+          "ne": "पहिलो स्ल्याबको कर तलबमा मात्र लाग्छ। दुवै आय हुँदा कट्टीले पहिले कुन आय घटाउने भन्ने कानुनले भनेको छैन।"
+        },
+        "alternatives": [
+          {
+            "value": false,
+            "why": {
+              "en": "If deductions reduce the salary first",
+              "ne": "कट्टीले पहिले तलब घटाउने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.car_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Car from the employer, share of the salary drawn",
+      "ne": "रोजगारदाताले दिएको सवारी साधन, खाइपाई आएको तलबको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.005",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "rule 13, p.252, no amendment noted"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.005",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "itr-17th",
+            "locator": "leaves rule 13 as it stood"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "rule 13, p.252"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.house_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "House from the employer, share of the salary drawn",
+      "ne": "रोजगारदाताले दिएको भवन, खाइपाई आएको तलबको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.02",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "rule 13, p.252, no amendment noted"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.02",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "itr-17th",
+            "locator": "leaves rule 13 as it stood"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "rule 13, p.252"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.benefits_use_basic_salary": {
+    "kind": "bool",
+    "label": {
+      "en": "Is a car or a house valued on the basic salary alone?",
+      "ne": "सवारी साधन र घरको मूल्य खाइपाई आएको तलबबाट मात्र गणना हुने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": true,
+        "status": "interpretation",
+        "force": "act",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "rule 13, p.252"
+          }
+        ],
+        "note": {
+          "en": "The rule says 'the salary drawn' and does not say whether allowances count.",
+          "ne": "नियमले 'खाइपाई आएको तलब' भन्छ, भत्ता गनिने वा नगनिने खुलाउँदैन।"
+        },
+        "alternatives": [
+          {
+            "value": false,
+            "why": {
+              "en": "If the whole salary counts, with allowances",
+              "ne": "भत्तासहितको सबै तलब गनिने भए"
+            }
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": true,
+        "status": "interpretation",
+        "force": "act",
+        "citations": [
+          {
+            "source": "itr-17th",
+            "locator": "leaves rule 13 as it stood"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "rule 13, p.252"
+          }
+        ],
+        "note": {
+          "en": "The rule says 'the salary drawn' and does not say whether allowances count.",
+          "ne": "नियमले 'खाइपाई आएको तलब' भन्छ, भत्ता गनिने वा नगनिने खुलाउँदैन।"
+        },
+        "alternatives": [
+          {
+            "value": false,
+            "why": {
+              "en": "If the whole salary counts, with allowances",
+              "ne": "भत्तासहितको सबै तलब गनिने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.retirement_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Retirement contributions: largest share of assessable income",
+      "ne": "अवकाश योगदान: निर्धारणयोग्य आयको अधिकतम हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2080/81"],
+        "value": "1/3",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ird-faq",
+            "locator": "retirement contribution"
+          },
+          {
+            "source": "itr-2080",
+            "locator": "Rule 21"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "Rule 21, p.255, and endnotes 7, 21 and 22"
+          }
+        ]
+      },
+      {
+        "years": ["2081/82", "2082/83"],
+        "value": "1/3",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 21, p.255, and endnotes 7, 21 and 22"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "1/3",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 1"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.retirement_cap_ssf": {
+    "kind": "money",
+    "label": {
+      "en": "Retirement contributions: cap for the Social Security Fund",
+      "ne": "अवकाश योगदान सीमा: सामाजिक सुरक्षा कोष"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2080/81"],
+        "value": "500000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ird-faq",
+            "locator": "retirement contribution"
+          },
+          {
+            "source": "itr-2080",
+            "locator": "Rule 21"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "Rule 21, p.255, and endnotes 7, 21 and 22"
+          }
+        ]
+      },
+      {
+        "years": ["2081/82", "2082/83"],
+        "value": "500000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 21, p.255, and endnotes 7, 21 and 22"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "500000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 1"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.retirement_cap_other": {
+    "kind": "money",
+    "label": {
+      "en": "Retirement contributions: cap for other approved funds",
+      "ne": "अवकाश योगदान सीमा: अन्य स्वीकृत कोष"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2080/81"],
+        "value": "300000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ird-faq",
+            "locator": "retirement contribution"
+          },
+          {
+            "source": "itr-2080",
+            "locator": "Rule 21"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "Rule 21, p.255, and endnotes 7, 21 and 22"
+          }
+        ]
+      },
+      {
+        "years": ["2081/82", "2082/83"],
+        "value": "500000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 21, p.255, and endnotes 7, 21 and 22"
+          },
+          {
+            "source": "ird-circulars-2080",
+            "locator": "p.32, change to rule 21"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "500000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 1"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.remote_a": {
+    "kind": "money",
+    "label": {
+      "en": "Remote-area deduction, class A",
+      "ne": "दुर्गम क्षेत्र छुट, क वर्ग"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "50000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(5), p.160"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "Rule 38, p.261"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "50000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.remote_b": {
+    "kind": "money",
+    "label": {
+      "en": "Remote-area deduction, class B",
+      "ne": "दुर्गम क्षेत्र छुट, ख वर्ग"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "40000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 38, p.261"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "40000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.remote_c": {
+    "kind": "money",
+    "label": {
+      "en": "Remote-area deduction, class C",
+      "ne": "दुर्गम क्षेत्र छुट, ग वर्ग"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "30000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 38, p.261"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "30000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.remote_d": {
+    "kind": "money",
+    "label": {
+      "en": "Remote-area deduction, class D",
+      "ne": "दुर्गम क्षेत्र छुट, घ वर्ग"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "20000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 38, p.261"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "20000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.remote_e": {
+    "kind": "money",
+    "label": {
+      "en": "Remote-area deduction, class E",
+      "ne": "दुर्गम क्षेत्र छुट, ङ वर्ग"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "10000",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 38, p.261"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "10000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 2"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.disability_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Disability deduction, share of the first band",
+      "ne": "अपाङ्गता छुट, पहिलो स्ल्याबको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.5",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(10), p.161"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.5",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(cha), pp.199-200"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 5"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.pension_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Pension deduction, share of the first band",
+      "ne": "निवृत्तभरण छुट, पहिलो स्ल्याबको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.25",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(9ka), p.161 and endnote 440"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.25",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(nga), p.199"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 4"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.couple_band_sets_shares": {
+    "kind": "bool",
+    "label": {
+      "en": "For a couple, are the pension and disability deductions shares of the couple's own first band?",
+      "ne": "दम्पतीको हकमा निवृत्तभरण र अपाङ्गता छुट दम्पतीकै पहिलो स्ल्याबबाट गणना हुने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": true,
+        "status": "secondary",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "baker-tilly-2082",
+            "locator": "pension deduction"
+          },
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(9ka) and (10), p.161"
+          }
+        ],
+        "note": {
+          "en": "The Act says 'the amount in clause (ka)' and does not say which table is meant for a couple. An accounting firm uses the couple's table.",
+          "ne": "ऐनले 'खण्ड (क) को रकम' भन्छ, दम्पतीका लागि कुन तालिका हो खुलाउँदैन। एक लेखा फर्मले दम्पतीको तालिका प्रयोग गरेको छ।"
+        },
+        "alternatives": [
+          {
+            "value": false,
+            "why": {
+              "en": "If the table for one person sets the share",
+              "ne": "एकलको तालिकाबाट हिस्सा गणना हुने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.life_cap": {
+    "kind": "money",
+    "label": {
+      "en": "Life insurance premium cap",
+      "ne": "जीवन (लगानी) बीमा प्रिमियम सीमा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "40000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(12), p.161 and endnote 444"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "40000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 6"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.health_cap": {
+    "kind": "money",
+    "label": {
+      "en": "Health insurance premium cap",
+      "ne": "स्वास्थ्य बीमा प्रिमियम सीमा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "20000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(16), p.162 and endnote 448"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "20000",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.2 item 7"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.building_cap": {
+    "kind": "money",
+    "label": {
+      "en": "Own private building insurance premium cap",
+      "ne": "निजी भवन बीमा प्रिमियम सीमा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "5000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(16ka), p.162 and endnote 449"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "10000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(ja), p.201"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 8"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.education_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Children's education fees, deductible share",
+      "ne": "सन्ततिको शिक्षण शुल्क, कट्टी हुने हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.25",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(jha), p.201"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 9"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.education_cap": {
+    "kind": "money",
+    "label": {
+      "en": "Children's education fees, cap",
+      "ne": "सन्ततिको शिक्षण शुल्क सीमा"
+    },
+    "entries": [
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "25000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57(26)(jha), p.201"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 9"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.gift_cap": {
+    "kind": "money",
+    "label": {
+      "en": "Gifts to approved organisations, cap",
+      "ne": "स्वीकृत संस्थालाई दिएको चन्दा सीमा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "100000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "s.12(2), p.33 and endnote 143, p.192"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "300000",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57 on s.12(2), p.191"
+          },
+          {
+            "source": "ird-booklet-2083",
+            "locator": "p.10"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.gift_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Gifts to approved organisations, largest share of adjusted taxable income",
+      "ne": "स्वीकृत संस्थालाई दिएको चन्दा, समायोजित करयोग्य आयको अधिकतम हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.05",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "s.12(2), p.33 and endnote 143, p.192"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.05",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57 on s.12(2), p.191, which changes only the amount"
+          },
+          {
+            "source": "ird-booklet-2083",
+            "locator": "p.10"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.gift_share_before_schedule_1": {
+    "kind": "bool",
+    "label": {
+      "en": "Is the 5% for gifts taken before the deductions of Schedule 1?",
+      "ne": "चन्दाको ५ प्रतिशत अनुसूची १ का कट्टीअघिको आयबाट गणना हुने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": true,
+        "status": "interpretation",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "s.2(kana1), p.15 and s.12(2), p.33"
+          }
+        ],
+        "note": {
+          "en": "Section 2 speaks of taxable income as if no gift was made. The deductions of Schedule 1 are read as coming after that.",
+          "ne": "दफा २ ले चन्दा नघटाएको करयोग्य आय भन्छ। अनुसूची १ का कट्टी त्यसपछि आउने मानिएको छ।"
+        },
+        "alternatives": [
+          {
+            "value": false,
+            "why": {
+              "en": "If the deductions of Schedule 1 come off first",
+              "ne": "अनुसूची १ का कट्टी पहिले घटाइने भए"
+            }
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": true,
+        "status": "interpretation",
+        "force": "act",
+        "citations": [
+          {
+            "source": "fa-2083",
+            "locator": "s.57 on s.12(2), p.191"
+          },
+          {
+            "source": "ita-2082",
+            "locator": "s.2(kana1), p.15"
+          }
+        ],
+        "note": {
+          "en": "Section 2 speaks of taxable income as if no gift was made. The deductions of Schedule 1 are read as coming after that.",
+          "ne": "दफा २ ले चन्दा नघटाएको करयोग्य आय भन्छ। अनुसूची १ का कट्टी त्यसपछि आउने मानिएको छ।"
+        },
+        "alternatives": [
+          {
+            "value": false,
+            "why": {
+              "en": "If the deductions of Schedule 1 come off first",
+              "ne": "अनुसूची १ का कट्टी पहिले घटाइने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.women_rebate": {
+    "kind": "ratio",
+    "label": {
+      "en": "Tax rebate for a woman whose only income is a salary",
+      "ne": "तलब मात्र आय भएकी महिलाको कर छुट"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.1",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(11), p.161 and endnote 442"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.1",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 10"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.women_rebate_for_couples": {
+    "kind": "bool",
+    "label": {
+      "en": "Does the rebate for women apply when a couple files together?",
+      "ne": "दम्पतीले सँगै विवरण पेश गर्दा महिला छुट पाइने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2083/84"],
+        "value": false,
+        "status": "interpretation",
+        "force": "assumption",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(11), p.161"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 10"
+          }
+        ],
+        "note": {
+          "en": "The law gives the rebate to a woman who earns only a salary. It does not mention couples who file together, and other calculators leave them out.",
+          "ne": "कानुनले तलब मात्र आय भएकी महिलालाई छुट दिन्छ। सँगै विवरण पेश गर्ने दम्पतीबारे केही भन्दैन र अन्य क्यालकुलेटरले पनि छुट दिँदैनन्।"
+        },
+        "alternatives": [
+          {
+            "value": true,
+            "why": {
+              "en": "If a couple can also claim it",
+              "ne": "दम्पतीले पनि छुट पाउने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.women_rebate_with_pension": {
+    "kind": "bool",
+    "label": {
+      "en": "Does a pension count as salary for the rebate for women?",
+      "ne": "महिला छुटका लागि निवृत्तभरणलाई पनि तलब मान्ने हो?"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2083/84"],
+        "value": false,
+        "status": "interpretation",
+        "force": "assumption",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "Sch.1 s.1(11), p.161"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 10"
+          }
+        ],
+        "note": {
+          "en": "The rebate needs income from employment only. No text was found that says how a pension counts.",
+          "ne": "यो छुट रोजगारीको आय मात्र हुँदा पाइन्छ। निवृत्तभरण कसरी गनिन्छ भन्ने व्यवस्था भेटिएन।"
+        },
+        "alternatives": [
+          {
+            "value": true,
+            "why": {
+              "en": "If a pension counts as income from employment",
+              "ne": "निवृत्तभरण पनि रोजगारीको आय मानिने भए"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.medical_share": {
+    "kind": "ratio",
+    "label": {
+      "en": "Medical tax credit, share of approved cost",
+      "ne": "औषधि उपचार कर मिलान, खर्चको हिस्सा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2082/83"],
+        "value": "0.15",
+        "status": "official",
+        "force": "act",
+        "citations": [
+          {
+            "source": "ita-2082",
+            "locator": "s.51(2)",
+            "method": "machine"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "0.15",
+        "status": "official",
+        "force": "guidance",
+        "citations": [
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 11"
+          }
+        ]
+      }
+    ]
+  },
+  "np.income_tax.param.medical_cap": {
+    "kind": "money",
+    "label": {
+      "en": "Medical tax credit, yearly cap",
+      "ne": "औषधि उपचार कर मिलान, वार्षिक सीमा"
+    },
+    "entries": [
+      {
+        "years": ["2080/81", "2080/81"],
+        "value": "750",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "ird-faq",
+            "locator": "medical tax credit"
+          },
+          {
+            "source": "itr-2080",
+            "locator": "Rule 17(3)"
+          },
+          {
+            "source": "itr-2082",
+            "locator": "Rule 17(3), p.254, and endnotes 7 and 18"
+          }
+        ]
+      },
+      {
+        "years": ["2081/82", "2082/83"],
+        "value": "1500",
+        "status": "official",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 17(3), p.254, and endnotes 7 and 18"
+          },
+          {
+            "source": "ird-circulars-2080",
+            "locator": "p.32, change to rule 17(3)"
+          }
+        ]
+      },
+      {
+        "years": ["2083/84", "2083/84"],
+        "value": "1500",
+        "status": "disputed",
+        "force": "rule",
+        "citations": [
+          {
+            "source": "itr-2082",
+            "locator": "Rule 17(3), p.254, and endnotes 7 and 18"
+          },
+          {
+            "source": "ird-circulars-2080",
+            "locator": "p.32, change to rule 17(3)"
+          },
+          {
+            "source": "itr-17th",
+            "locator": "whole text: changes rules 15 and 26 only"
+          },
+          {
+            "source": "ird-rates-2083",
+            "locator": "p.3 item 11"
+          }
+        ],
+        "note": {
+          "en": "Rule 17 says Rs 1,500, and in 2081 the tax office told its own offices so. Its sheet for 2083/84 still prints Rs 750.",
+          "ne": "नियम १७ मा रु १,५०० छ र २०८१ मा कर विभागले आफ्ना कार्यालयलाई यही जनाएको थियो। २०८३/८४ को दर पानामा भने अझै रु ७५० नै छ।"
+        },
+        "alternatives": [
+          {
+            "value": "750",
+            "why": {
+              "en": "If the tax office uses the amount on its own sheet",
+              "ne": "कर कार्यालयले आफ्नै दर पानाको रकम लागू गरेमा"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1319 @@
+{
+  "cases": [
+    {
+      "name": "Vehicle in 2083/84: car 1300",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "car_1300"
+      },
+      "expect": {
+        "tax": "6500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: car 2000",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "car_2000"
+      },
+      "expect": {
+        "tax": "7000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: car 2900",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "car_2900"
+      },
+      "expect": {
+        "tax": "7500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: car 4000",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "car_4000"
+      },
+      "expect": {
+        "tax": "9500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: car above 4000",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "car_above_4000"
+      },
+      "expect": {
+        "tax": "11000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: small truck",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "small_truck"
+      },
+      "expect": {
+        "tax": "9500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: mini tipper",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "mini_tipper"
+      },
+      "expect": {
+        "tax": "11000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: truck or bus",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "truck_or_bus"
+      },
+      "expect": {
+        "tax": "12500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: heavy machine",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "heavy_machine"
+      },
+      "expect": {
+        "tax": "17500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: oil tanker",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "oil_tanker"
+      },
+      "expect": {
+        "tax": "17500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: tractor",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "tractor"
+      },
+      "expect": {
+        "tax": "3500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: power tiller",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "power_tiller"
+      },
+      "expect": {
+        "tax": "3000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: three wheeler",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "three_wheeler"
+      },
+      "expect": {
+        "tax": "3500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: electric 50",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "electric_50"
+      },
+      "expect": {
+        "tax": "4000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: electric 125",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "electric_125"
+      },
+      "expect": {
+        "tax": "5000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: electric 200",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "electric_200"
+      },
+      "expect": {
+        "tax": "7500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: electric above 200",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "electric_above_200"
+      },
+      "expect": {
+        "tax": "9500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: e rickshaw",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "e_rickshaw"
+      },
+      "expect": {
+        "tax": "3500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2083/84: two wheeler",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "two_wheeler"
+      },
+      "expect": {
+        "tax": "3000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Vehicle in 2082/83: car 1300",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "car_1300"
+      },
+      "expect": {
+        "tax": "5500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: car 2000",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "car_2000"
+      },
+      "expect": {
+        "tax": "6000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: car 2900",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "car_2900"
+      },
+      "expect": {
+        "tax": "6500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: car 4000",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "car_4000"
+      },
+      "expect": {
+        "tax": "8000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: car above 4000",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "car_above_4000"
+      },
+      "expect": {
+        "tax": "9000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: small truck",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "small_truck"
+      },
+      "expect": {
+        "tax": "8000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: mini tipper",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "mini_tipper"
+      },
+      "expect": {
+        "tax": "9000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: truck or bus",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "truck_or_bus"
+      },
+      "expect": {
+        "tax": "10500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: heavy machine",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "heavy_machine"
+      },
+      "expect": {
+        "tax": "15500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: oil tanker",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "oil_tanker"
+      },
+      "expect": {
+        "tax": "15500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: tractor",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "tractor"
+      },
+      "expect": {
+        "tax": "2500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: power tiller",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "power_tiller"
+      },
+      "expect": {
+        "tax": "2000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: three wheeler",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "three_wheeler"
+      },
+      "expect": {
+        "tax": "2500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: electric 50",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "electric_50"
+      },
+      "expect": {
+        "tax": "3000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: electric 125",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "electric_125"
+      },
+      "expect": {
+        "tax": "4000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: electric 200",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "electric_200"
+      },
+      "expect": {
+        "tax": "6000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Vehicle in 2082/83: electric above 200",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "electric_above_200"
+      },
+      "expect": {
+        "tax": "7500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Remote area A in 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "a"
+      },
+      "expect": {
+        "total_deductions": "50000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 2"
+    },
+    {
+      "name": "Remote area B in 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "b"
+      },
+      "expect": {
+        "total_deductions": "40000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 2"
+    },
+    {
+      "name": "Remote area C in 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "c"
+      },
+      "expect": {
+        "total_deductions": "30000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 2"
+    },
+    {
+      "name": "Remote area D in 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "d"
+      },
+      "expect": {
+        "total_deductions": "20000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 2"
+    },
+    {
+      "name": "Remote area E in 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "e"
+      },
+      "expect": {
+        "total_deductions": "10000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 2"
+    },
+    {
+      "name": "Remote area A in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "a"
+      },
+      "expect": {
+        "total_deductions": "50000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 38"
+    },
+    {
+      "name": "Remote area B in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "b"
+      },
+      "expect": {
+        "total_deductions": "40000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 38"
+    },
+    {
+      "name": "Remote area C in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "c"
+      },
+      "expect": {
+        "total_deductions": "30000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 38"
+    },
+    {
+      "name": "Remote area D in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "d"
+      },
+      "expect": {
+        "total_deductions": "20000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 38"
+    },
+    {
+      "name": "Remote area E in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "remote_area": "e"
+      },
+      "expect": {
+        "total_deductions": "10000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 38"
+    },
+    {
+      "name": "Social Security Fund cap in 2080/81",
+      "program": "income-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "3000000",
+        "retirement_fund": "ssf",
+        "retirement_contribution": "900000"
+      },
+      "expect": {
+        "retirement_deduction": "500000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 21, before its 15th amendment"
+    },
+    {
+      "name": "Cap of the other funds in 2080/81",
+      "program": "income-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "3000000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "900000"
+      },
+      "expect": {
+        "retirement_deduction": "300000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 21, before its 15th amendment"
+    },
+    {
+      "name": "A third of the income in 2080/81",
+      "program": "income-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "600000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "900000"
+      },
+      "expect": {
+        "retirement_deduction": "200000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 21, before its 15th amendment"
+    },
+    {
+      "name": "Three insurances at their caps in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "life_premium": "90000",
+        "health_premium": "90000",
+        "building_premium": "90000"
+      },
+      "expect": {
+        "total_deductions": "65000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(12), (16) and (16ka)"
+    },
+    {
+      "name": "Pension in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "0",
+        "pension_income": "1000000"
+      },
+      "expect": {
+        "total_deductions": "125000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(9ka)"
+    },
+    {
+      "name": "Disability in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "is_disabled": true
+      },
+      "expect": {
+        "total_deductions": "250000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(10)"
+    },
+    {
+      "name": "Pension of a couple in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "couple",
+        "employment_income": "0",
+        "pension_income": "1000000"
+      },
+      "expect": {
+        "total_deductions": "150000.00"
+      },
+      "basis": "derived",
+      "origin": "Our reading: a quarter of the couple's own first band"
+    },
+    {
+      "name": "A quarter of the school fees",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "education_fees": "60000"
+      },
+      "expect": {
+        "total_deductions": "15000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 3"
+    },
+    {
+      "name": "Gift and life insurance in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "life_premium": "40000",
+        "charity_gifts": "90000"
+      },
+      "expect": {
+        "total_deductions": "90000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, section 12(2). Our reading: 5% before the deductions of Schedule 1"
+    },
+    {
+      "name": "Gift and life insurance in 2083/84",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "life_premium": "40000",
+        "charity_gifts": "90000"
+      },
+      "expect": {
+        "total_deductions": "90000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, section 12(2). Our reading: 5% before the deductions of Schedule 1"
+    },
+    {
+      "name": "Salary and pension: the salary fills the first band",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "600000",
+        "pension_income": "600000"
+      },
+      "expect": {
+        "taxable_income": "950000.00",
+        "first_band_tax": "6000.00"
+      },
+      "basis": "derived",
+      "origin": "Our reading of Schedule 1, section 1(1)(ka)"
+    },
+    {
+      "name": "No women's rebate for a couple",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "couple",
+        "employment_income": "2000000",
+        "is_woman": true
+      },
+      "expect": {
+        "women_rebate": "0.00",
+        "tax": "160000.00"
+      },
+      "basis": "derived",
+      "origin": "Our reading of Schedule 1, section 1(11)"
+    },
+    {
+      "name": "No women's rebate with a pension",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1500000",
+        "pension_income": "100000",
+        "is_woman": true
+      },
+      "expect": {
+        "women_rebate": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Our reading of Schedule 1, section 1(11)"
+    },
+    {
+      "name": "Women's rebate in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "is_woman": true
+      },
+      "expect": {
+        "women_rebate": "8500.00",
+        "tax": "76500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(11)"
+    },
+    {
+      "name": "Medical credit in 2082/83, below the cap",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "medical_expenses": "5000"
+      },
+      "expect": {
+        "medical_credit": "750.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, section 51"
+    },
+    {
+      "name": "Medical credit in 2082/83, at the cap",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "medical_expenses": "90000"
+      },
+      "expect": {
+        "medical_credit": "1500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 17(3)"
+    },
+    {
+      "name": "Medical credit in 2080/81, at the cap",
+      "program": "income-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1000000",
+        "medical_expenses": "90000"
+      },
+      "expect": {
+        "medical_credit": "750.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 17(3), before its 15th amendment"
+    },
+    {
+      "name": "A house from the employer in 2080/81",
+      "program": "income-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "2000000",
+        "employer_house": true,
+        "drawn_salary": "1000000"
+      },
+      "expect": {
+        "assessable_income": "2020000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 13(2)"
+    },
+    {
+      "name": "Exactly at both limits of D-01",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false,
+        "turnover": "3000000",
+        "income": "300000"
+      },
+      "expect": {
+        "scheme": "d01",
+        "tax": "7500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 3"
+    },
+    {
+      "name": "Exactly at the income limit of D-02",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false,
+        "turnover": "5000000",
+        "income": "1000000"
+      },
+      "expect": {
+        "scheme": "d02",
+        "tax": "27500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 4 and 5"
+    },
+    {
+      "name": "A professional below the limits of D-01",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": true,
+        "turnover": "1000000",
+        "income": "100000"
+      },
+      "expect": {
+        "scheme": "d01",
+        "tax": "7500.00"
+      },
+      "basis": "derived",
+      "origin": "Our reading of section 4(4)"
+    },
+    {
+      "name": "Foreign service income in 2082/83",
+      "program": "foreign-service-tax",
+      "on": "2026-01-10",
+      "inputs": {
+        "received": "100000",
+        "is_in_business": false
+      },
+      "expect": {
+        "tax": "5000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act as amended by the Finance Act 2082, Schedule 1, section 1(4ka)"
+    },
+    {
+      "name": "No floor before December 2026",
+      "program": "ssf-contribution",
+      "on": "2026-09-01",
+      "inputs": {
+        "basic_pay": "20000",
+        "total_pay": "100000"
+      },
+      "expect": {
+        "contribution_base": "20000.00",
+        "total_contribution": "6200.00"
+      },
+      "basis": "derived",
+      "origin": "Our reading: no floor was found before Ordinance 16 of 2083"
+    },
+    {
+      "name": "The most overtime that fits in a month",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "20800",
+        "total_pay": "30000",
+        "in_ssf": false,
+        "overtime_hours": "109"
+      },
+      "expect": {
+        "overtime_pay": "16350.00"
+      },
+      "basis": "derived",
+      "origin": "Labour Act 2074, sections 30 and 31"
+    },
+    {
+      "name": "Single woman of exactly the age limit",
+      "program": "social-allowance",
+      "on": "2026-12-20",
+      "inputs": {
+        "group": "single_woman",
+        "age": "60"
+      },
+      "expect": {
+        "monthly_amount": "2660.00"
+      },
+      "basis": "derived",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Medical credit in 2083/84, below the cap",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1200000",
+        "medical_expenses": "5000"
+      },
+      "expect": {
+        "medical_credit": "750.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 3"
+    },
+    {
+      "name": "One rupee above the turnover limit of D-01",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false,
+        "turnover": "3000001",
+        "income": "300000"
+      },
+      "expect": {
+        "scheme": "d02",
+        "tax": "7500.01"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "One rupee above the income limit of D-01",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false,
+        "turnover": "3000000",
+        "income": "300001"
+      },
+      "refused": "UNSUPPORTED_CASE",
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "One rupee above the turnover limit of D-02",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false,
+        "turnover": "10000001",
+        "income": "900000"
+      },
+      "refused": "UNSUPPORTED_CASE",
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "One rupee above the income limit of D-02",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false,
+        "turnover": "5000000",
+        "income": "1000001"
+      },
+      "refused": "UNSUPPORTED_CASE",
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "More overtime than fits in a month",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "20800",
+        "total_pay": "30000",
+        "in_ssf": false,
+        "overtime_hours": "110"
+      },
+      "refused": "UNSUPPORTED_CASE",
+      "basis": "derived",
+      "origin": "Labour Act 2074, section 30"
+    },
+    {
+      "name": "One year too young: single woman",
+      "program": "social-allowance",
+      "on": "2026-12-20",
+      "inputs": {
+        "group": "single_woman",
+        "age": "59"
+      },
+      "expect": {
+        "monthly_amount": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "One year too young: senior dalit or karnali",
+      "program": "social-allowance",
+      "on": "2026-12-20",
+      "inputs": {
+        "group": "senior_dalit_or_karnali",
+        "age": "59"
+      },
+      "expect": {
+        "monthly_amount": "0.00"
+      },
+      "basis": "derived",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Medical credit in 2083/84, far above the cap",
+      "program": "income-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "1500000",
+        "medical_expenses": "90000"
+      },
+      "expect": {
+        "medical_credit": "1500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 17(3)"
+    },
+    {
+      "name": "Cap of the other funds since 2081/82",
+      "program": "income-tax",
+      "fiscalYear": "2081/82",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "3000000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "900000"
+      },
+      "expect": {
+        "retirement_deduction": "500000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 21, after its 15th amendment"
+    },
+    {
+      "name": "Foreign service income in 2080/81",
+      "program": "foreign-service-tax",
+      "on": "2023-10-01",
+      "inputs": {
+        "received": "100000",
+        "is_in_business": false
+      },
+      "expect": {
+        "tax": "5000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, Schedule 1, section 1(4ka)"
+    },
+    {
+      "name": "Two buses in 2080/81",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2080/81",
+      "inputs": {
+        "vehicle": "truck_or_bus",
+        "count": "2"
+      },
+      "expect": {
+        "tax": "21000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Foreign service income in 2081/82",
+      "program": "foreign-service-tax",
+      "on": "2024-10-01",
+      "inputs": {
+        "received": "100000",
+        "is_in_business": false
+      },
+      "expect": {
+        "tax": "5000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, Schedule 1, section 1(4ka)"
+    },
+    {
+      "name": "Two buses in 2081/82",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2081/82",
+      "inputs": {
+        "vehicle": "truck_or_bus",
+        "count": "2"
+      },
+      "expect": {
+        "tax": "21000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "Social Security Fund in 2080/81",
+      "program": "ssf-contribution",
+      "on": "2023-10-01",
+      "inputs": {
+        "basic_pay": "30000",
+        "total_pay": "40000"
+      },
+      "expect": {
+        "employee_contribution": "3300.00",
+        "employer_contribution": "6000.00",
+        "total_contribution": "9300.00"
+      },
+      "basis": "derived",
+      "origin": "Rates of 11% and 20%, as a law firm gives them"
+    },
+    {
+      "name": "Social Security Fund in 2081/82",
+      "program": "ssf-contribution",
+      "on": "2024-10-01",
+      "inputs": {
+        "basic_pay": "30000",
+        "total_pay": "40000"
+      },
+      "expect": {
+        "employee_contribution": "3300.00",
+        "employer_contribution": "6000.00",
+        "total_contribution": "9300.00"
+      },
+      "basis": "derived",
+      "origin": "Rates of 11% and 20%, as a law firm gives them"
+    },
+    {
+      "name": "Social Security Fund in 2082/83",
+      "program": "ssf-contribution",
+      "on": "2025-10-01",
+      "inputs": {
+        "basic_pay": "30000",
+        "total_pay": "40000"
+      },
+      "expect": {
+        "employee_contribution": "3300.00",
+        "employer_contribution": "6000.00",
+        "total_contribution": "9300.00"
+      },
+      "basis": "derived",
+      "origin": "Procedure of the Social Security Fund, section 25"
+    },
+    {
+      "name": "Overtime at the minimum wage counts Rs 63 an hour",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "12170",
+        "total_pay": "19550",
+        "in_ssf": false,
+        "overtime_hours": "8"
+      },
+      "expect": {
+        "overtime_pay": "756.00"
+      },
+      "basis": "derived",
+      "origin": "Labour Act 2074, section 31, and the minimum wage for an hour"
+    },
+    {
+      "name": "A third of the income in 2082/83",
+      "program": "income-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "filing": "single",
+        "employment_income": "900000",
+        "retirement_fund": "epf_or_cit",
+        "retirement_contribution": "900000"
+      },
+      "expect": {
+        "retirement_deduction": "300000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Rules, rule 21"
+    },
+    {
+      "name": "Two small children of a Dalit family",
+      "program": "social-allowance",
+      "on": "2026-12-20",
+      "inputs": {
+        "group": "dalit_child",
+        "age": "3",
+        "children": "2"
+      },
+      "expect": {
+        "monthly_amount": "2000.00"
+      },
+      "basis": "derived",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    }
+  ]
+}

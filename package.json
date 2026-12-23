@@ -1,0 +1,36 @@
+{
+  "name": "niyamkit-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Nepal's tax and benefit rules as open, tested, cited code",
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -b && pnpm --filter @niyamkit/web build",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm test:oracle",
+    "typecheck": "tsc -b && tsc -p tsconfig.tests.json",
+    "reference": "tsc -b && node packages/nepal/scripts/write-reference.ts",
+    "new-year": "node packages/nepal/scripts/new-year.ts",
+    "test:oracle": "python3 -m unittest discover -s oracle"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@niyamkit/engine": "workspace:*",
+    "@niyamkit/nepal": "workspace:*",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "axe-core": "^4.14.1",
+    "fast-check": "5.0.1",
+    "happy-dom": "21.0.4",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

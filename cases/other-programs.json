@@ -1,0 +1,906 @@
+{
+  "cases": [
+    {
+      "name": "Shop in a city under both limits",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "turnover": "2500000",
+        "income": "250000",
+        "location": "metro",
+        "trade": "goods",
+        "is_professional": false
+      },
+      "expect": {
+        "scheme": "d01",
+        "tax": "7500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "Village shop",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "turnover": "1000000",
+        "income": "100000",
+        "location": "other",
+        "trade": "goods",
+        "is_professional": false
+      },
+      "expect": {
+        "scheme": "d01",
+        "tax": "2500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "Shop with 80 lakh turnover",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "turnover": "8000000",
+        "income": "700000",
+        "location": "municipality",
+        "trade": "goods",
+        "is_professional": false
+      },
+      "expect": {
+        "scheme": "d02",
+        "tax": "48000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "Gas dealer with 1 crore turnover",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "turnover": "10000000",
+        "income": "300000",
+        "location": "metro",
+        "trade": "low_margin",
+        "is_professional": false
+      },
+      "expect": {
+        "tax": "27500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "Service with 45 lakh turnover",
+      "program": "small-business-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "turnover": "4500000",
+        "income": "900000",
+        "location": "metro",
+        "trade": "services",
+        "is_professional": false
+      },
+      "expect": {
+        "tax": "37500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, pages 3 to 5"
+    },
+    {
+      "name": "Freelancer paid from abroad",
+      "program": "foreign-service-tax",
+      "on": "2026-08-01",
+      "inputs": {
+        "received": "100000",
+        "is_in_business": false
+      },
+      "expect": {
+        "tax": "5000.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act, Schedule 1, section 1(4ka)"
+    },
+    {
+      "name": "Before the 60% floor",
+      "program": "ssf-contribution",
+      "from": "2026-10-18",
+      "to": "2026-11-17",
+      "inputs": {
+        "basic_pay": "20000",
+        "total_pay": "50000"
+      },
+      "expect": {
+        "employee_contribution": "2200.00",
+        "employer_contribution": "4000.00"
+      },
+      "basis": "derived",
+      "origin": "Rates of 11% and 20%"
+    },
+    {
+      "name": "After the 60% floor",
+      "program": "ssf-contribution",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "basic_pay": "20000",
+        "total_pay": "50000"
+      },
+      "expect": {
+        "contribution_base": "30000.00",
+        "employee_contribution": "3300.00",
+        "employer_contribution": "6000.00",
+        "total_contribution": "9300.00"
+      },
+      "basis": "derived",
+      "origin": "Ordinance 16 of 2083, section 4"
+    },
+    {
+      "name": "Senior citizen of 70",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "senior",
+        "age": "70"
+      },
+      "expect": {
+        "monthly_amount": "4000.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Senior citizen of 69",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "senior",
+        "age": "69"
+      },
+      "expect": {
+        "monthly_amount": "0.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Widow of any age",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "widow",
+        "age": "30"
+      },
+      "expect": {
+        "monthly_amount": "2660.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Full disability",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "full_disability",
+        "age": "12"
+      },
+      "expect": {
+        "monthly_amount": "3990.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Severe disability",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "severe_disability",
+        "age": "12"
+      },
+      "expect": {
+        "monthly_amount": "2128.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Endangered group",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "endangered_group",
+        "age": "1"
+      },
+      "expect": {
+        "monthly_amount": "3990.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Three small children: two are paid",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "child",
+        "age": "4",
+        "children": "3"
+      },
+      "expect": {
+        "monthly_amount": "1064.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Child of five",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "child",
+        "age": "5"
+      },
+      "expect": {
+        "monthly_amount": "0.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Dalit senior of 60",
+      "program": "social-allowance",
+      "from": "2026-12-16",
+      "to": "2027-01-15",
+      "inputs": {
+        "group": "senior_dalit_or_karnali",
+        "age": "60"
+      },
+      "expect": {
+        "monthly_amount": "2660.00"
+      },
+      "basis": "official",
+      "origin": "Citizens' budget for 2083/84, page 33"
+    },
+    {
+      "name": "Interest of 1 lakh on a savings account",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "interest_from_bank",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "6000.00",
+        "received": "94000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, section 88(3), and 5, section 92"
+    },
+    {
+      "name": "Consultant without VAT registration",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "service_fee",
+        "amount": "50000"
+      },
+      "expect": {
+        "tax": "7500.00",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)"
+    },
+    {
+      "name": "Contract of exactly 50,000: nothing is withheld",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "contract",
+        "amount": "50000"
+      },
+      "expect": {
+        "tax": "0.00",
+        "taxed_amount": "0.00",
+        "is_final": "nothing"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 3, section 89(1)"
+    },
+    {
+      "name": "Contract of 50,001: tax on all of it",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "contract",
+        "amount": "50001"
+      },
+      "expect": {
+        "tax": "750.02",
+        "taxed_amount": "50001.00",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 3, section 89(1)"
+    },
+    {
+      "name": "Meeting allowance of 20,000",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "meeting",
+        "amount": "20000"
+      },
+      "expect": {
+        "tax": "3000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1 and 6, section 92"
+    },
+    {
+      "name": "Meeting allowance above 20,000",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "meeting",
+        "amount": "20001"
+      },
+      "expect": {
+        "tax": "3000.15",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1 and 6, section 92"
+    },
+    {
+      "name": "Prize of 8 lakh: 5 lakh are free",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "prize",
+        "amount": "800000"
+      },
+      "expect": {
+        "tax": "75000.00",
+        "taxed_amount": "300000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 3, section 88ka(2)"
+    },
+    {
+      "name": "Retirement lump sum of 8 lakh: 5 lakh are free",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "retirement_payment",
+        "amount": "800000"
+      },
+      "expect": {
+        "tax": "15000.00",
+        "taxed_amount": "300000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(1)"
+    },
+    {
+      "name": "Retirement lump sum of 30 lakh: half is free",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "retirement_payment",
+        "amount": "3000000"
+      },
+      "expect": {
+        "tax": "75000.00",
+        "taxed_amount": "1500000.00"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(1)"
+    },
+    {
+      "name": "House rent paid to a person",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "house_rent_to_person",
+        "amount": "25000"
+      },
+      "expect": {
+        "tax": "0.00",
+        "received": "25000.00",
+        "is_final": "nothing"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 3, section 88(1)(5)(kha)"
+    },
+    {
+      "name": "Gain on land owned for 6 years",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "land_gain_long",
+        "amount": "1000000"
+      },
+      "expect": {
+        "tax": "75000.00",
+        "is_final": "no_return"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 4, section 95ka(5)"
+    },
+    {
+      "name": "Taxi of 1,200 cc",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "car_1300"
+      },
+      "expect": {
+        "tax": "6500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Three trucks",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2083/84",
+      "inputs": {
+        "vehicle": "truck_or_bus",
+        "count": "3"
+      },
+      "expect": {
+        "tax": "37500.00"
+      },
+      "basis": "derived",
+      "origin": "IRD rate sheet for 2083/84, page 6"
+    },
+    {
+      "name": "Truck in the year before",
+      "program": "hire-vehicle-tax",
+      "fiscalYear": "2082/83",
+      "inputs": {
+        "vehicle": "truck_or_bus"
+      },
+      "expect": {
+        "tax": "10500.00"
+      },
+      "basis": "derived",
+      "origin": "Income Tax Act to Finance Act 2082, Schedule 1, section 1(13)"
+    },
+    {
+      "name": "1 lakh: other interest",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "other_interest",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "15000.00",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)"
+    },
+    {
+      "name": "1 lakh: dividend",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "dividend",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "5000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, section 88(2), and 5, section 92"
+    },
+    {
+      "name": "1 lakh: service fee vat",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "service_fee_vat",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "1500.00",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(4)"
+    },
+    {
+      "name": "1 lakh: teaching",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "teaching",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "15000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, pages 1 and 6, section 92"
+    },
+    {
+      "name": "1 lakh: land rent to person",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "land_rent_to_person",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "10000.00",
+        "is_final": "not_in_business"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(5), and 5, section 92"
+    },
+    {
+      "name": "1 lakh: other rent",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "other_rent",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "10000.00",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(5)"
+    },
+    {
+      "name": "1 lakh: vehicle rent",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "vehicle_rent",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "10000.00",
+        "is_final": "vehicle"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(5), and 6, section 92"
+    },
+    {
+      "name": "1 lakh: vehicle rent vat",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "vehicle_rent_vat",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "1500.00",
+        "is_final": "vehicle"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 1, section 88(1)(5)(ka), and 6, section 92"
+    },
+    {
+      "name": "1 lakh: transport",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "transport",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "2500.00",
+        "is_final": "vehicle"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, section 88(1)(8), and 6, section 92"
+    },
+    {
+      "name": "1 lakh: transport vat",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "transport_vat",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "1500.00",
+        "is_final": "vehicle"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, section 88(1)(8), and 6, section 92"
+    },
+    {
+      "name": "1 lakh: insurance agent",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "insurance_agent",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "20000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, and 6, section 92"
+    },
+    {
+      "name": "1 lakh: literary royalty",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "literary_royalty",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "1500.00",
+        "is_final": "advance"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2"
+    },
+    {
+      "name": "1 lakh: press article",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "press_article",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "0.00",
+        "is_final": "nothing"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 3"
+    },
+    {
+      "name": "1 lakh: life insurance gain",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "life_insurance_gain",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "5000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, and 5, section 92"
+    },
+    {
+      "name": "1 lakh: windfall",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "windfall",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "25000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, and 6, section 92"
+    },
+    {
+      "name": "1 lakh: land gain short",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "land_gain_short",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "10000.00",
+        "is_final": "no_return"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 4, section 95ka(5), and 6, section 92"
+    },
+    {
+      "name": "1 lakh: unlisted share gain",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "unlisted_share_gain",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "10000.00",
+        "is_final": "no_return"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 4, section 95ka(2), and 6, section 92"
+    },
+    {
+      "name": "1 lakh: foreign school fee",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "foreign_school_fee",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "5000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 2, and 6, section 92"
+    },
+    {
+      "name": "1 lakh: language test fee",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "language_test_fee",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "15000.00",
+        "is_final": "unsaid"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 4"
+    },
+    {
+      "name": "1 lakh: online sale",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "online_sale",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "1000.00",
+        "is_final": "unsaid"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 5, section 95ka(6nga)"
+    },
+    {
+      "name": "1 lakh: ride sharing",
+      "program": "withholding-tax",
+      "on": "2026-12-20",
+      "inputs": {
+        "payment": "ride_sharing",
+        "amount": "100000"
+      },
+      "expect": {
+        "tax": "1000.00",
+        "is_final": "final"
+      },
+      "basis": "derived",
+      "origin": "IRD sheet of withholding rates for 2083/84, page 5, section 95ka(6cha), and the information booklet, page 11"
+    },
+    {
+      "name": "Exactly the minimum wage, no fund",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "12170",
+        "total_pay": "19550",
+        "in_ssf": false
+      },
+      "expect": {
+        "below_minimum": "0.00",
+        "worker_fund_share": "1217.00",
+        "employer_fund_share": "1217.00",
+        "gratuity": "1013.76",
+        "employer_cost": "21780.76",
+        "paid_to_worker": "18333.00",
+        "festival_pay": "12170.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Labour Act 2074, sections 28 to 53"
+    },
+    {
+      "name": "Total pay is enough but basic pay is not",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "10000",
+        "total_pay": "25000",
+        "in_ssf": false
+      },
+      "expect": {
+        "below_minimum": "2170.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Labour Act 2074, sections 28 to 53"
+    },
+    {
+      "name": "Both are too low: the larger difference counts",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "12000",
+        "total_pay": "15000",
+        "in_ssf": false
+      },
+      "expect": {
+        "below_minimum": "4550.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Labour Act 2074, sections 28 to 53"
+    },
+    {
+      "name": "10 hours of overtime on a basic pay of 20,800",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "20800",
+        "total_pay": "30000",
+        "in_ssf": false,
+        "overtime_hours": "10"
+      },
+      "expect": {
+        "overtime_pay": "1500.00",
+        "employer_cost": "35312.64",
+        "paid_to_worker": "29420.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Labour Act 2074, sections 28 to 53"
+    },
+    {
+      "name": "A member of the Social Security Fund has no separate gratuity",
+      "program": "labour-pay",
+      "on": "2027-01-01",
+      "inputs": {
+        "basic_pay": "30000",
+        "total_pay": "40000",
+        "in_ssf": true
+      },
+      "expect": {
+        "worker_fund_share": "3300.00",
+        "employer_fund_share": "6000.00",
+        "gratuity": "0.00",
+        "employer_cost": "46000.00",
+        "paid_to_worker": "36700.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Labour Act 2074, sections 28 to 53"
+    },
+    {
+      "name": "Festival payment after 5 months",
+      "program": "labour-pay",
+      "on": "2025-10-01",
+      "inputs": {
+        "basic_pay": "24000",
+        "total_pay": "30000",
+        "in_ssf": false,
+        "months_worked": "5"
+      },
+      "expect": {
+        "festival_pay": "10000.00"
+      },
+      "basis": "derived",
+      "origin": "Worked by hand from the Labour Act 2074, sections 28 to 53"
+    }
+  ]
+}
