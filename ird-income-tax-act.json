@@ -62,6 +62,7 @@
     }
   ],
   "unreadable": 5,
-  "failures": 0,
-  "lastSuccess": "2026-12-25T00:43:42.429Z"
+  "failures": 1,
+  "lastSuccess": "2026-12-25T00:43:42.429Z",
+  "lastProblem": "Could not be reached (TypeError)"
 }
