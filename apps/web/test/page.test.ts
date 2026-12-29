@@ -54,12 +54,12 @@ describe("the calculator", () => {
     expect(find("header a.premium").getAttribute("href")).toBe("https://example.org/?lang=ne");
   });
 
-  it("says that it is a beta in both languages, also beside a result", () => {
-    expect(find(".beta").textContent).toBe(`Beta ${WORDS.beta.en}`);
+  it("keeps the review notice beside results in both languages without a release label", () => {
+    expect(find(".review-notice").textContent).toBe(WORDS.reviewNotice.en);
     find("#language").click();
-    expect(find(".beta").textContent).toBe(`बिटा ${WORDS.beta.ne}`);
+    expect(find(".review-notice").textContent).toBe(WORDS.reviewNotice.ne);
     submit();
-    expect(find(".beta").textContent).toContain(WORDS.beta.ne);
+    expect(find(".review-notice").textContent).toContain(WORDS.reviewNotice.ne);
   });
 
   it("shows the tax, how far to trust it, the disclaimer, the sources and the steps", () => {

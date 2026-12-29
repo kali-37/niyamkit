@@ -135,12 +135,7 @@ export const mount = (root: HTMLElement, settings: Settings): void => {
           languageButton(language, (next) => change({ language: next }, "#language")),
         ),
       ),
-      el(
-        "aside",
-        { class: "beta", "aria-label": WORDS.betaName[language] },
-        el("strong", {}, WORDS.betaName[language]),
-        ` ${WORDS.beta[language]}`,
-      ),
+      el("aside", { class: "review-notice" }, WORDS.reviewNotice[language]),
       el(
         "main",
         {},

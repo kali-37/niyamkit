@@ -93,7 +93,7 @@ header p {
   border-color: var(--brand);
 }
 
-.beta {
+.review-notice {
   margin: 0 0 1.5rem;
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;

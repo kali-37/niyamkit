@@ -14,8 +14,7 @@ export const WORDS = {
     en: "Nepal's tax and benefit rules, with the source of every rate.",
     ne: "नेपालको कर र भत्ताका नियम, हरेक दरको स्रोतसहित।",
   },
-  betaName: { en: "Beta", ne: "बिटा" },
-  beta: {
+  reviewNotice: {
     en: "Not checked by a tax professional yet. Do not rely on a result without checking it.",
     ne: "कर विशेषज्ञले अझै जाँचेको छैन। नतिजा नजाँची भर नपर्नुहोस्।",
   },
