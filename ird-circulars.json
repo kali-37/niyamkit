@@ -1,6 +1,12 @@
 {
   "notices": [
     {
+      "id": "13736",
+      "title": "परिपत्र २०८१/०८२",
+      "date": "2083-09-02",
+      "url": "https://ird.gov.np/content/13736/"
+    },
+    {
       "id": "13735",
       "title": "परिपत्र २०८०/०८१",
       "date": "2083-09-02",
@@ -25,6 +31,12 @@
       "url": "https://ird.gov.np/content/13732/"
     },
     {
+      "id": "13757",
+      "title": "शिक्षा सेवा शुल्क फिर्तासम्बन्धी प्रक्रियागत मापदण्ड, २०७८ (प्रथम संशोधन २०८३/०९/०७)",
+      "date": "2083-09-13",
+      "url": "https://ird.gov.np/content/13757/"
+    },
+    {
       "id": "13746",
       "title": "कर सम्बन्धी नजिर/फैसला सङ्ग्रह",
       "date": "2083-09-07",
@@ -41,16 +53,9 @@
       "title": "परिपत्र २०८२/०८३",
       "date": "2083-09-02",
       "url": "https://ird.gov.np/content/13737/"
-    },
-    {
-      "id": "13736",
-      "title": "परिपत्र २०८१/०८२",
-      "date": "2083-09-02",
-      "url": "https://ird.gov.np/content/13736/"
     }
   ],
   "unreadable": 5,
-  "failures": 1,
-  "lastSuccess": "2026-12-25T00:43:55.253Z",
-  "lastProblem": "Could not be reached (TypeError)"
+  "failures": 0,
+  "lastSuccess": "2026-12-31T00:42:30.723Z"
 }

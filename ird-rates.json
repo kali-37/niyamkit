@@ -37,6 +37,12 @@
       "url": "https://ird.gov.np/content/9567/"
     },
     {
+      "id": "13757",
+      "title": "शिक्षा सेवा शुल्क फिर्तासम्बन्धी प्रक्रियागत मापदण्ड, २०७८ (प्रथम संशोधन २०८३/०९/०७)",
+      "date": "2083-09-13",
+      "url": "https://ird.gov.np/content/13757/"
+    },
+    {
       "id": "13746",
       "title": "कर सम्बन्धी नजिर/फैसला सङ्ग्रह",
       "date": "2083-09-07",
@@ -62,7 +68,6 @@
     }
   ],
   "unreadable": 5,
-  "failures": 1,
-  "lastSuccess": "2026-12-25T00:43:30.135Z",
-  "lastProblem": "Could not be reached (TypeError)"
+  "failures": 0,
+  "lastSuccess": "2026-12-31T00:42:07.033Z"
 }
