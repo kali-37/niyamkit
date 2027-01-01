@@ -22,7 +22,7 @@
     "test:oracle": "python3 -m unittest discover -s oracle"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@niyamkit/engine": "workspace:*",
     "@niyamkit/nepal": "workspace:*",
     "@types/node": "26.6.12",
